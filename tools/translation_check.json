@@ -1,0 +1,596 @@
+{
+ "af": {
+  "score": 0.85,
+  "untranslated": 0,
+  "example": "My broer werk in 'n hospitaal naby die rivier.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "sq": {
+  "score": 0.82,
+  "untranslated": 0,
+  "example": "Vëllai im punon në një spital pranë lumit.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "am": {
+  "score": 0.36,
+  "untranslated": 0,
+  "example": "የእኔ ጓደኛን በይፋ ባሕር ላይ አንድ ሆስፒታል ውስጥ ይሰራል.",
+  "back": "My friend works in a hospital on the sea."
+ },
+ "ar": {
+  "score": 0.71,
+  "untranslated": 0,
+  "example": "أمي تعمل في مستشفى بالقرب من النهر.",
+  "back": "My mother works in a hospital near the river."
+ },
+ "hy": {
+  "score": 0.45,
+  "untranslated": 0,
+  "example": "Իմ երեխա աշխատում է մի բժշկության վրա, որը գնում է թռչունի մոտ:",
+  "back": "My son is working on a medicine that goes close to flying."
+ },
+ "ast": {
+  "score": 0.66,
+  "untranslated": 0,
+  "example": "El mio hermanu trabaya nun hospital cerca del ríu.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "az": {
+  "score": 0.56,
+  "untranslated": 0,
+  "example": "Qardaşım axırıncadan bir xəstəxanada çalışır.",
+  "back": "My brother worked in a hospital."
+ },
+ "ba": {
+  "score": 0.25,
+  "untranslated": 0,
+  "example": "Бәйғәмбәребеҙ, минең ата-бабаларым, бер госпиталь бар.",
+  "back": "My parents were in a hospital."
+ },
+ "be": {
+  "score": 0.58,
+  "untranslated": 0,
+  "example": "Мой брат працуе ў больніцы каля ракі.",
+  "back": "My brother works in a hospital near the city of Rakhine."
+ },
+ "bn": {
+  "score": 0.77,
+  "untranslated": 0,
+  "example": "আমার ভাই নদীর কাছাকাছি একটি হাসপাতালে কাজ করে।",
+  "back": "My brother works in a hospital near the river."
+ },
+ "bs": {
+  "score": 0.81,
+  "untranslated": 0,
+  "example": "Moj brat radi u bolnici blizu rijeke.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "br": {
+  "score": 0.13,
+  "untranslated": 0,
+  "example": "D'ar c'hentañ a viz Kerzu 2012 e oa bet un den o lammat gant un harz-lamm eus an 32vet estaj.",
+  "back": "I’ve seen a person I’ve never seen before."
+ },
+ "bg": {
+  "score": 0.77,
+  "untranslated": 0,
+  "example": "Моят брат работи в болница близо до реката.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "my": {
+  "score": 0.29,
+  "untranslated": 0,
+  "example": "ကျွန်တော်တို့ရဲ့အိမ်ခြံနက်ဘ်ဆိုက်အောက်မှာတစ်ဦးရိုးရှင်းလေ့ကျင့်ခန်းအတွက်အလုပ်လုပ်ပါတယ်.",
+  "back": "Our home site works in a simple tutorial below."
+ },
+ "ca": {
+  "score": 0.83,
+  "untranslated": 0,
+  "example": "El meu germà treballa en un hospital prop del riu.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ceb": {
+  "score": 0.37,
+  "untranslated": 0,
+  "example": "Ang akong babaye nagtrabaho sa usa ka ospital malapit sa dagat.",
+  "back": "My father worked in a US hospital near the river."
+ },
+ "zh": {
+  "score": 0.78,
+  "untranslated": 0,
+  "example": "我的哥哥在河边的一家医院工作。",
+  "back": "My brother worked in a hospital on the river."
+ },
+ "hr": {
+  "score": 0.81,
+  "untranslated": 0,
+  "example": "Moj brat radi u bolnici blizu rijeke.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "cs": {
+  "score": 0.77,
+  "untranslated": 0,
+  "example": "Můj bratr pracuje v nemocnici u řeky.",
+  "back": "My brother works in a hospital on the river."
+ },
+ "da": {
+  "score": 0.79,
+  "untranslated": 0,
+  "example": "Min bror arbejder på et hospital i nærheden af floden.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "nl": {
+  "score": 0.82,
+  "untranslated": 0,
+  "example": "Mijn broer werkt in een ziekenhuis bij de rivier.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "et": {
+  "score": 0.78,
+  "untranslated": 0,
+  "example": "Minu vend töötab haiglas jõe lähedal.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "fi": {
+  "score": 0.79,
+  "untranslated": 0,
+  "example": "Veljeni työskentelee sairaalassa joen lähellä.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "fr": {
+  "score": 0.83,
+  "untranslated": 0,
+  "example": "Mon frère travaille dans un hôpital près du fleuve.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ff": {
+  "score": 0.03,
+  "untranslated": 0,
+  "example": "So Mo Di Mi Do Fr Sa So",
+  "back": "February 2019"
+ },
+ "gl": {
+  "score": 0.84,
+  "untranslated": 0,
+  "example": "O meu irmán traballa nun hospital preto do río.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "lg": {
+  "score": 0.07,
+  "untranslated": 0,
+  "example": "Ebibala ebibala ebibali ebibala ebebala ebibala.",
+  "back": "Colored coloured coloured coloured coloured colours."
+ },
+ "ka": {
+  "score": 0.52,
+  "untranslated": 0,
+  "example": "ჩემი მეგობარი მუშაობს სასტუმროში რკინის ახლოს.",
+  "back": "My friend works in a hotel near the steel."
+ },
+ "de": {
+  "score": 0.81,
+  "untranslated": 0,
+  "example": "Mein Bruder arbeitet in einem Krankenhaus neben dem Fluss.",
+  "back": "My brother works in a hospital next to the river."
+ },
+ "el": {
+  "score": 0.78,
+  "untranslated": 0,
+  "example": "Ο αδελφός μου εργάζεται σε ένα νοσοκομείο κοντά στο ποτάμι.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "gu": {
+  "score": 0.14,
+  "untranslated": 0,
+  "example": "બ્રિટિશ યુનિવર્સિટીના એક વિદ્યાર્થીનું નામ ‘River’ છે.",
+  "back": "Everything else is “River”."
+ },
+ "ht": {
+  "score": 0.69,
+  "untranslated": 0,
+  "example": "Fèy mwen ap travay nan yon hospitalis ki tou pre rivi a.",
+  "back": "My father is working in a hospital near the river."
+ },
+ "ha": {
+  "score": 0.42,
+  "untranslated": 0,
+  "example": "My brother yana aiki a cikin magungunan gine-gine kusa da jirgin kasa.",
+  "back": "My brother works in buildings near the train."
+ },
+ "he": {
+  "score": 0.85,
+  "untranslated": 0,
+  "example": "אח שלי עובד בבית חולים ליד הנהר.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "hi": {
+  "score": 0.77,
+  "untranslated": 0,
+  "example": "मेरे भाई नदी के पास एक अस्पताल में काम करते हैं।",
+  "back": "My brother works in a hospital near the river."
+ },
+ "hu": {
+  "score": 0.77,
+  "untranslated": 0,
+  "example": "A testvérem egy kórházban dolgozik a folyó közelében.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "is": {
+  "score": 0.82,
+  "untranslated": 0,
+  "example": "Bróðir minn vinnur í sjúkrahúsi við ströndina.",
+  "back": "My brother works in a hospital on the beach."
+ },
+ "ig": {
+  "score": 0.38,
+  "untranslated": 0,
+  "example": "My brother na-arụ ọrụ na a ụlọ ọgwụ dị n'okpuru okpomọkụ.",
+  "back": "My brother is working in a hospital under temperature."
+ },
+ "ilo": {
+  "score": 0.33,
+  "untranslated": 0,
+  "example": "Nagtrabahoak iti ospital iti asideg ti river.",
+  "back": "I went to the hospital along the river."
+ },
+ "id": {
+  "score": 0.86,
+  "untranslated": 0,
+  "example": "Dia bekerja di sebuah rumah sakit dekat sungai.",
+  "back": "He worked in a hospital near the river."
+ },
+ "ga": {
+  "score": 0.11,
+  "untranslated": 0,
+  "example": "13) Cumann Uaimheadóireachta na hÉireann (cuid de Chumann Tarrtháil Uaimhe na hÉireann).",
+  "back": "You can drink your own beer!"
+ },
+ "it": {
+  "score": 0.84,
+  "untranslated": 0,
+  "example": "Il mio fratello lavora in un ospedale vicino al fiume.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ja": {
+  "score": 0.69,
+  "untranslated": 0,
+  "example": "兄は川の近くの病院で働いています。",
+  "back": "He works in a hospital near the river."
+ },
+ "jv": {
+  "score": 0.51,
+  "untranslated": 0,
+  "example": "Kakakku kerja ing rumah sakit ing dekat sungai.",
+  "back": "My sister worked in a hospital near the river."
+ },
+ "kn": {
+  "score": 0.26,
+  "untranslated": 1,
+  "example": "ಕಲಬುರಗಿ ಸ 11:ಬರುವ ವರ್ಷದ ಅಕ್ಟೋಬರ್ 2 ರೊಳಗೆ ದೇಶವನ್ನು ಬಯಲು ಶೌಚ ಮುಕ್ತ ರಾಷ್ಟ್ರವನ್ನಾಗಿ ಘೋಷಿಸುವ ಉದ್ದೇಶವನ್ನು ಕೇಂದ್ರ ಸರಕಾರ ಹೊಂದಿದೆ ಎಂದು ಕೇಂದ್ರ ಕುಡಿಯುವ ನೀರು ಮತ್ತು ನೈರ್ಮಲ್ಯ ಖಾತೆ ಸಚಿವ ರಮೇಶ ಜಿಗಜಿಣಗಿ ಹೇಳಿದರು.",
+  "back": "In this case, it is necessary to make sure that you have the right to do so, and that you have the power to do so, because of the fact that you have the ability to do so...."
+ },
+ "kk": {
+  "score": 0.23,
+  "untranslated": 0,
+  "example": "Әкімшілік департаменті Өлшемдер арасында «Бизнес-инкубатор» бағдарламасы бар.",
+  "back": "In the middle of the city, there is a “business incubator”."
+ },
+ "km": {
+  "score": 0.48,
+  "untranslated": 0,
+  "example": "ក្មេងប្រុសរបស់ខ្ញុំធ្វើការនៅក្នុងមន្ទីរពិសោធន៍នៅតំបន់ខាងលិច។",
+  "back": "My boyfriend works in a lab in the western region."
+ },
+ "ko": {
+  "score": 0.75,
+  "untranslated": 0,
+  "example": "내 동생은 강 근처의 병원에서 일한다.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "lo": {
+  "score": 0.26,
+  "untranslated": 0,
+  "example": "ຜູ້ຊາຍຂອງຂ້າພະເຈົ້າເຮັດວຽກໃນໂຮງແຮມທີ່ຢູ່ໃກ້ກັບນ້ໍາ.",
+  "back": "My husband worked at a hotel near the water."
+ },
+ "lv": {
+  "score": 0.82,
+  "untranslated": 0,
+  "example": "Mans brālis strādā slimnīcā pie upes.",
+  "back": "My brother works in a hospital on the river."
+ },
+ "ln": {
+  "score": 0.07,
+  "untranslated": 0,
+  "example": "Na na na na na na ndako na ndako ya mayi.",
+  "back": "I have a lot to do with you."
+ },
+ "lt": {
+  "score": 0.8,
+  "untranslated": 0,
+  "example": "Mano brolis dirba ligoninėje netoli upės.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "lb": {
+  "score": 0.6,
+  "untranslated": 0,
+  "example": "De Brudder arbeit an engem Krankenhaus bei de Fluss.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "mk": {
+  "score": 0.75,
+  "untranslated": 0,
+  "example": "Мојот брат работи во болница во близина на реката.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "mg": {
+  "score": 0.6,
+  "untranslated": 0,
+  "example": "Ny raiko dia miasa ao amin'ny hopitaly akaikin'ny renirano.",
+  "back": "My father works in a hospital near the river."
+ },
+ "ms": {
+  "score": 0.78,
+  "untranslated": 0,
+  "example": "Beliau bekerja di sebuah hospital berhampiran sungai.",
+  "back": "He worked in a hospital near the river."
+ },
+ "ml": {
+  "score": 0.64,
+  "untranslated": 0,
+  "example": "എന്റെ സഹോദരൻ നദിയുടെ അടുത്തുള്ള ഒരു ആശുപത്രിയിൽ ജോലി ചെയ്യുന്നു.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "mr": {
+  "score": 0.68,
+  "untranslated": 0,
+  "example": "माझा भाऊ नदीच्या जवळ एका रुग्णालयात काम करतो.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "mn": {
+  "score": 0.4,
+  "untranslated": 0,
+  "example": "Миний оюутны бааз нь болзол дээр ажилладаг.",
+  "back": "My student base is working on a meeting."
+ },
+ "ne": {
+  "score": 0.21,
+  "untranslated": 0,
+  "example": "उनी आफ्नो पुस्ताका कमै मात्र भर्सटायल खेलाडीमध्ये एक हुन् ।",
+  "back": "One of the most famous workshops was held in the Hall of Fame."
+ },
+ "ns": {
+  "score": 0.17,
+  "untranslated": 0,
+  "example": "Tshedimošo ya Mohlakanelwa ke mohuta wo o hwetšwago mabaka a river.",
+  "back": "Shelving in mountains and rivers."
+ },
+ "no": {
+  "score": 0.85,
+  "untranslated": 0,
+  "example": "Min bror jobber på et sykehus nær elven.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "oc": {
+  "score": 0.69,
+  "untranslated": 0,
+  "example": "Mon frère trabalha dins un hospital a costat del riu.",
+  "back": "My brother works in a hospital next to the river."
+ },
+ "or": {
+  "score": 0.15,
+  "untranslated": 0,
+  "example": "କେଉଁ ଲୋକମାନେ ଅଦା ଖାଇବା କଥା ନୁହେଁ Don’t Use Ginger If You Have Any of These Conditions",
+  "back": "Do you know if you don’t use ginger if you have any of these conditions"
+ },
+ "ps": {
+  "score": 0.59,
+  "untranslated": 0,
+  "example": "زما برادرم په رودخانه کې د ناروغۍ کې کار کوي.",
+  "back": "My brother works in a hospital on the river."
+ },
+ "fa": {
+  "score": 0.74,
+  "untranslated": 0,
+  "example": "برادر من در یک بیمارستان نزدیک به رودخانه کار می کند.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "pl": {
+  "score": 0.73,
+  "untranslated": 0,
+  "example": "Mój brat pracuje w szpitalu przy rzece.",
+  "back": "My brother works in a hospital on the river."
+ },
+ "pt": {
+  "score": 0.75,
+  "untranslated": 0,
+  "example": "Meu irmão trabalha em um hospital perto do rio.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "pa": {
+  "score": 0.4,
+  "untranslated": 0,
+  "example": "ਮੇਰੇ ਬ੍ਰਾਊਜ਼ਰ ਇੱਕ ਹਾਰਡਵੇਅਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ, ਜੋ ਕਿ ਰੇਲ ਗੱਡੀ ਦੇ ਆਲੇ-ਦੁਆਲੇ.",
+  "back": "My browser works in a hardware that runs around the train."
+ },
+ "ro": {
+  "score": 0.8,
+  "untranslated": 0,
+  "example": "Fratele meu lucrează într-un spital lângă râu.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ru": {
+  "score": 0.79,
+  "untranslated": 0,
+  "example": "Мой брат работает в больнице возле реки.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "gd": {
+  "score": 0.27,
+  "untranslated": 0,
+  "example": "A sireadh an hospital ann an rìsta.",
+  "back": "He was taken to Anne’s hospital."
+ },
+ "sr": {
+  "score": 0.83,
+  "untranslated": 0,
+  "example": "Мој брат ради у болници близу реке.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "sd": {
+  "score": 0.37,
+  "untranslated": 0,
+  "example": "منھنجي ڀاءُ نهار جي ويڙھيءَ ۾ هڪ بیمارستان ۾ ڪم ڪري ٿو.",
+  "back": "My brother is in the hospital."
+ },
+ "si": {
+  "score": 0.74,
+  "untranslated": 0,
+  "example": "මගේ සහෝදරයා ගඟ අසල රෝහලක වැඩ කරනවා.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "sk": {
+  "score": 0.79,
+  "untranslated": 0,
+  "example": "Môj brat pracuje v nemocnici pri rieke.",
+  "back": "My brother works in a hospital on the river."
+ },
+ "sl": {
+  "score": 0.8,
+  "untranslated": 0,
+  "example": "Moj brat dela v bolnišnici blizu reke.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "so": {
+  "score": 0.3,
+  "untranslated": 1,
+  "example": "Waayo, waxaan u baahan tahay in la xayawaanka xayawaanka ka mid ah xayawaanka.",
+  "back": "“I am the one who gives you the gift of the worshipers."
+ },
+ "es": {
+  "score": 0.83,
+  "untranslated": 0,
+  "example": "Mi hermano trabaja en un hospital cerca del río.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "su": {
+  "score": 0.48,
+  "untranslated": 0,
+  "example": "Anjeunna aya di rumah sakit di sakuliah sungai.",
+  "back": "He was in a hospital on the river side."
+ },
+ "sw": {
+  "score": 0.74,
+  "untranslated": 0,
+  "example": "Ndugu yangu anafanya kazi katika hospitali karibu na mto.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ss": {
+  "score": 0.28,
+  "untranslated": 0,
+  "example": "Ngena ngemvume nge-akhawunti ye-Hospital Near the River",
+  "back": "Log in with Hospital Near the River account"
+ },
+ "sv": {
+  "score": 0.84,
+  "untranslated": 0,
+  "example": "Min bror arbetar på ett sjukhus nära floden.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "tl": {
+  "score": 0.63,
+  "untranslated": 1,
+  "example": "Ang aking kapatid ay nagtrabaho sa isang ospital malapit sa dagat.",
+  "back": "My brother worked in a hospital near the river."
+ },
+ "ta": {
+  "score": 0.54,
+  "untranslated": 0,
+  "example": "என் சகோதரர் ஒரு ரயிலில் மருத்துவமனையில் வேலை செய்கிறார்.",
+  "back": "My brother is working in a hospital."
+ },
+ "th": {
+  "score": 0.75,
+  "untranslated": 0,
+  "example": "พี่ชายของฉันทํางานในโรงพยาบาลใกล้กับแม่น้ํา",
+  "back": "My brother worked in a hospital near the river."
+ },
+ "tn": {
+  "score": 0.13,
+  "untranslated": 0,
+  "example": "Tshekki ya go tsenngwa ke tlhokomelwa ke bokgwakgwa ka bokgwakgwa.",
+  "back": "In this way, we will be able to establish the right to participate in the process of publication."
+ },
+ "tr": {
+  "score": 0.74,
+  "untranslated": 0,
+  "example": "Kardeşim nehir kenarında bir hastanede çalışıyor.",
+  "back": "My brother works in a hospital on the river side."
+ },
+ "uk": {
+  "score": 0.83,
+  "untranslated": 0,
+  "example": "Мій брат працює в лікарні поблизу річки.",
+  "back": "My brother works in a hospital near the river."
+ },
+ "ur": {
+  "score": 0.73,
+  "untranslated": 0,
+  "example": "میری بہن ایک دریا کے قریب ایک ہسپتال میں کام کرتی ہے.",
+  "back": "My sister works in a hospital near the river."
+ },
+ "uz": {
+  "score": 0.26,
+  "untranslated": 0,
+  "example": "O‘z o‘z o‘zi o‘z o’z o‘z bir hospitalda o‘z o'z o‘z rini.",
+  "back": "O’z o’z, o’z or o’z in a hospital."
+ },
+ "vi": {
+  "score": 0.79,
+  "untranslated": 0,
+  "example": "Anh trai tôi làm việc trong một bệnh viện gần sông.",
+  "back": "My brother worked in a hospital near the river."
+ },
+ "cy": {
+  "score": 0.32,
+  "untranslated": 0,
+  "example": "Mae'r brother yn gweithio mewn chymheredd lle mae'r rwyf.",
+  "back": "The brother is working at the temperature where I am."
+ },
+ "fy": {
+  "score": 0.53,
+  "untranslated": 0,
+  "example": "My broer wurket yn in hospitaal by de rivier.",
+  "back": "My brother worked in a hospital by the river."
+ },
+ "wo": {
+  "score": 0.06,
+  "untranslated": 0,
+  "example": "Wolof.com - Wolof.ca",
+  "back": "Wolof.com - Wolof.ca"
+ },
+ "xh": {
+  "score": 0.43,
+  "untranslated": 0,
+  "example": "I-brother yam usebenza kwi-hospital e-River.",
+  "back": "My brother works at the River Hospital."
+ },
+ "yi": {
+  "score": 0.39,
+  "untranslated": 0,
+  "example": "עס איז געגרינדעט אין בית חולים ליד הנהר.",
+  "back": "There is no hospital near the river."
+ },
+ "yo": {
+  "score": 0.32,
+  "untranslated": 0,
+  "example": "Ọlọrun mi ṣiṣẹ ni oju-iwe ọgbin nigba ti awọn orilẹ-ede.",
+  "back": "My God works in the hospital while the nations."
+ },
+ "zu": {
+  "score": 0.5,
+  "untranslated": 0,
+  "example": "I-brother yami isebenza emzimbeni e-River.",
+  "back": "My brother works on the River body."
+ }
+}

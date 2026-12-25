@@ -1,0 +1,2652 @@
+[
+ {
+  "code": "af",
+  "name": "Afrikaans",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.908,
+   "madlad": 0.901
+  },
+  "voices": [
+   {
+    "id": "af_ZA-google-medium",
+    "path": "af/af_ZA/google/medium/af_ZA-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "sq",
+  "name": "Albanian",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.861,
+   "madlad": 0.86
+  },
+  "voices": [
+   {
+    "id": "sq_AL-edon-medium",
+    "path": "sq/sq_AL/edon/medium/sq_AL-edon-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "am",
+  "name": "Amharic",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.413,
+   "madlad": 0.786
+  },
+  "voices": []
+ },
+ {
+  "code": "ar",
+  "name": "Arabic",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.761,
+   "madlad": 0.822
+  },
+  "voices": [
+   {
+    "id": "ar_JO-clartts-medium",
+    "path": "ar/ar_JO/clartts/medium/ar_JO-clartts-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution 4.0 International",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ar_JO-kareem-medium",
+    "path": "ar/ar_JO/kareem/medium/ar_JO-kareem-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "ar_JO-kareem-low",
+    "path": "ar/ar_JO/kareem/low/ar_JO-kareem-low.onnx",
+    "quality": "low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "hy",
+  "name": "Armenian",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.527,
+   "madlad": 0.736
+  },
+  "voices": [
+   {
+    "id": "hy_AM-gor-medium",
+    "path": "hy/hy_AM/gor/medium/hy_AM-gor-medium.onnx",
+    "quality": "medium",
+    "license": "GPL 2.0",
+    "license_class": "open",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "ast",
+  "name": "Asturian",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.664
+  },
+  "voices": []
+ },
+ {
+  "code": "az",
+  "name": "Azerbaijani",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.623,
+   "madlad": 0.678
+  },
+  "voices": []
+ },
+ {
+  "code": "ba",
+  "name": "Bashkir",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.247,
+   "madlad": 0.276
+  },
+  "voices": []
+ },
+ {
+  "code": "be",
+  "name": "Belarusian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.665,
+   "madlad": 0.717
+  },
+  "voices": []
+ },
+ {
+  "code": "bn",
+  "name": "Bengali",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.815,
+   "madlad": 0.84
+  },
+  "voices": [
+   {
+    "id": "bn_BD-google-medium",
+    "path": "bn/bn_BD/google/medium/bn_BD-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "bs",
+  "name": "Bosnian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.865,
+   "madlad": 0.896
+  },
+  "voices": []
+ },
+ {
+  "code": "br",
+  "name": "Breton",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.142,
+   "madlad": 0.565
+  },
+  "voices": []
+ },
+ {
+  "code": "bg",
+  "name": "Bulgarian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.828,
+   "madlad": 0.893
+  },
+  "voices": [
+   {
+    "id": "bg_BG-dimitar-medium",
+    "path": "bg/bg_BG/dimitar/medium/bg_BG-dimitar-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "my",
+  "name": "Burmese",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.349,
+   "madlad": 0.776
+  },
+  "voices": []
+ },
+ {
+  "code": "ca",
+  "name": "Catalan",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.853,
+   "madlad": 0.86
+  },
+  "voices": [
+   {
+    "id": "ca_ES-upc_ona-medium",
+    "path": "ca/ca_ES/upc_ona/medium/ca_ES-upc_ona-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY-SA 3.0 ES",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ca_ES-upc_ona-x_low",
+    "path": "ca/ca_ES/upc_ona/x_low/ca_ES-upc_ona-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC BY-SA 3.0 ES",
+    "license_class": "open",
+    "mb": 21
+   },
+   {
+    "id": "ca_ES-upc_pau-x_low",
+    "path": "ca/ca_ES/upc_pau/x_low/ca_ES-upc_pau-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC BY-SA 3.0 ES",
+    "license_class": "open",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "ceb",
+  "name": "Cebuano",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.374,
+   "madlad": 0.245
+  },
+  "voices": []
+ },
+ {
+  "code": "zh",
+  "name": "Chinese",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.824,
+   "madlad": 0.833
+  },
+  "voices": [
+   {
+    "id": "zh_CN-chaowen-medium",
+    "path": "zh/zh_CN/chaowen/medium/zh_CN-chaowen-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "zh_CN-huayan-medium",
+    "path": "zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx",
+    "quality": "medium",
+    "license": "Unknown",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "zh_CN-huayan-x_low",
+    "path": "zh/zh_CN/huayan/x_low/zh_CN-huayan-x_low.onnx",
+    "quality": "x_low",
+    "license": "Unknown",
+    "license_class": "unclear",
+    "mb": 21
+   },
+   {
+    "id": "zh_CN-xiao_ya-medium",
+    "path": "zh/zh_CN/xiao_ya/medium/zh_CN-xiao_ya-medium.onnx",
+    "quality": "medium",
+    "license": "Non-commercial use (see https://www.data-baker.com/data/index/TNtts/)",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "hr",
+  "name": "Croatian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.872,
+   "madlad": 0.88
+  },
+  "voices": []
+ },
+ {
+  "code": "cs",
+  "name": "Czech",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.874,
+   "madlad": 0.89
+  },
+  "voices": [
+   {
+    "id": "cs_CZ-jirka-medium",
+    "path": "cs/cs_CZ/jirka/medium/cs_CZ-jirka-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "cs_CZ-kasandra-medium",
+    "path": "cs/cs_CZ/kasandra/medium/cs_CZ-kasandra-medium.onnx",
+    "quality": "medium",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "cs_CZ-jirka-low",
+    "path": "cs/cs_CZ/jirka/low/cs_CZ-jirka-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "da",
+  "name": "Danish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.857,
+   "madlad": 0.916
+  },
+  "voices": [
+   {
+    "id": "da_DK-talesyntese-medium",
+    "path": "da/da_DK/talesyntese/medium/da_DK-talesyntese-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.881,
+   "madlad": 0.899
+  },
+  "voices": [
+   {
+    "id": "nl_NL-alex-medium",
+    "path": "nl/nl_NL/alex/medium/nl_NL-alex-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_BE-flemishguy-medium",
+    "path": "nl/nl_BE/flemishguy/medium/nl_BE-flemishguy-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_BE-nathalie-medium",
+    "path": "nl/nl_BE/nathalie/medium/nl_BE-nathalie-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_BE-rdh-medium",
+    "path": "nl/nl_BE/rdh/medium/nl_BE-rdh-medium.onnx",
+    "quality": "medium",
+    "license": "CC0 1.0 Universal",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_NL-mls-medium",
+    "path": "nl/nl_NL/mls/medium/nl_NL-mls-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY 4.0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "nl_NL-pim-medium",
+    "path": "nl/nl_NL/pim/medium/nl_NL-pim-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_NL-ronnie-medium",
+    "path": "nl/nl_NL/ronnie/medium/nl_NL-ronnie-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "nl_BE-nathalie-x_low",
+    "path": "nl/nl_BE/nathalie/x_low/nl_BE-nathalie-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 21
+   },
+   {
+    "id": "nl_BE-rdh-x_low",
+    "path": "nl/nl_BE/rdh/x_low/nl_BE-rdh-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC0 1.0 Universal",
+    "license_class": "open",
+    "mb": 21
+   }
+  ]
+ },
+ {
+  "code": "en",
+  "name": "English",
+  "source": true,
+  "translation": "good",
+  "scores": {},
+  "voices": [
+   {
+    "id": "en_US-bryce-medium",
+    "path": "en/en_US/bryce/medium/en_US-bryce-medium.onnx",
+    "quality": "medium",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "en_GB-alba-medium",
+    "path": "en/en_GB/alba/medium/en_GB-alba-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-aru-medium",
+    "path": "en/en_GB/aru/medium/en_GB-aru-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "en_GB-cori-high",
+    "path": "en/en_GB/cori/high/en_GB-cori-high.onnx",
+    "quality": "high",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "en_GB-cori-medium",
+    "path": "en/en_GB/cori/medium/en_GB-cori-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0 (Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA Corporation)",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-northern_english_male-medium",
+    "path": "en/en_GB/northern_english_male/medium/en_GB-northern_english_male-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-SA 4.0 International",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-southern_english_female-medium",
+    "path": "en/en_GB/southern_english_female/medium/en_GB-southern_english_female-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-SA 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "en_GB-vctk-medium",
+    "path": "en/en_GB/vctk/medium/en_GB-vctk-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "en_US-hifi_tts_92-medium",
+    "path": "en/en_US/hifi_tts_92/medium/en_US-hifi_tts_92-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0 (Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA Corporation)",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-joe-medium",
+    "path": "en/en_US/joe/medium/en_US-joe-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-john-medium",
+    "path": "en/en_US/john/medium/en_US-john-medium.onnx",
+    "quality": "medium",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "en_US-kathleen-medium",
+    "path": "en/en_US/kathleen/medium/en_US-kathleen-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-kristin-medium",
+    "path": "en/en_US/kristin/medium/en_US-kristin-medium.onnx",
+    "quality": "medium",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "en_US-libritts-high",
+    "path": "en/en_US/libritts/high/en_US-libritts-high.onnx",
+    "quality": "high",
+    "license": "CC BY 4.0",
+    "license_class": "open",
+    "mb": 137
+   },
+   {
+    "id": "en_US-libritts_r-medium",
+    "path": "en/en_US/libritts_r/medium/en_US-libritts_r-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0",
+    "license_class": "open",
+    "mb": 79
+   },
+   {
+    "id": "en_US-ljspeech-high",
+    "path": "en/en_US/ljspeech/high/en_US-ljspeech-high.onnx",
+    "quality": "high",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "en_US-ljspeech-medium",
+    "path": "en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx",
+    "quality": "medium",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "en_US-mike-medium",
+    "path": "en/en_US/mike/medium/en_US-mike-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-norman-medium",
+    "path": "en/en_US/norman/medium/en_US-norman-medium.onnx",
+    "quality": "medium",
+    "license": "public domain",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "en_US-reza_ibrahim-medium",
+    "path": "en/en_US/reza_ibrahim/medium/en_US-reza_ibrahim-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-sam-medium",
+    "path": "en/en_US/sam/medium/en_US-sam-medium.onnx",
+    "quality": "medium",
+    "license": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-southern_english_female-low",
+    "path": "en/en_GB/southern_english_female/low/en_GB-southern_english_female-low.onnx",
+    "quality": "low",
+    "license": "CC-BY-SA 4.0 International",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_US-kathleen-low",
+    "path": "en/en_US/kathleen/low/en_US-kathleen-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-alan-medium",
+    "path": "en/en_GB/alan/medium/en_GB-alan-medium.onnx",
+    "quality": "medium",
+    "license": "All rights reserved (\"Copyright 2022 Mycroft AI, All Rights Reserved\" in the voice's LICENSE file). **Not licensed for commercial use.**",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-jenny_dioco-medium",
+    "path": "en/en_GB/jenny_dioco/medium/en_GB-jenny_dioco-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-amy-medium",
+    "path": "en/en_US/amy/medium/en_US-amy-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-arctic-medium",
+    "path": "en/en_US/arctic/medium/en_US-arctic-medium.onnx",
+    "quality": "medium",
+    "license": "The seven original CMU ARCTIC speakers (awb, bdl, clb, jmk, ksp, rms, slt) are under the CMU license below, which permits any use, commercial or otherwise. The eleven additional speakers (aew, ahw, aup, axb, eey, fem, gka, ljm, lnh, rxr, slp) are distributed without a license statement.",
+    "license_class": "unclear",
+    "mb": 77
+   },
+   {
+    "id": "en_US-danny-medium",
+    "path": "en/en_US/danny/medium/en_US-danny-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-kusal-medium",
+    "path": "en/en_US/kusal/medium/en_US-kusal-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-lessac-high",
+    "path": "en/en_US/lessac/high/en_US-lessac-high.onnx",
+    "quality": "high",
+    "license": "https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html",
+    "license_class": "unclear",
+    "mb": 114
+   },
+   {
+    "id": "en_US-lessac-medium",
+    "path": "en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    "quality": "medium",
+    "license": "https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-alan-low",
+    "path": "en/en_GB/alan/low/en_GB-alan-low.onnx",
+    "quality": "low",
+    "license": "All rights reserved (\"Copyright 2022 Mycroft AI, All Rights Reserved\" in the voice's LICENSE file). **Not licensed for commercial use.**",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-amy-low",
+    "path": "en/en_US/amy/low/en_US-amy-low.onnx",
+    "quality": "low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_US-lessac-low",
+    "path": "en/en_US/lessac/low/en_US-lessac-low.onnx",
+    "quality": "low",
+    "license": "https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "en_GB-semaine-medium",
+    "path": "en/en_GB/semaine/medium/en_GB-semaine-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 77
+   },
+   {
+    "id": "en_US-hfc_female-medium",
+    "path": "en/en_US/hfc_female/medium/en_US-hfc_female-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+    "license_class": "non-commercial",
+    "mb": 63
+   },
+   {
+    "id": "en_US-hfc_male-medium",
+    "path": "en/en_US/hfc_male/medium/en_US-hfc_male-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+    "license_class": "non-commercial",
+    "mb": 63
+   },
+   {
+    "id": "en_US-l2arctic-medium",
+    "path": "en/en_US/l2arctic/medium/en_US-l2arctic-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "license_class": "non-commercial",
+    "mb": 77
+   },
+   {
+    "id": "en_US-ryan-high",
+    "path": "en/en_US/ryan/high/en_US-ryan-high.onnx",
+    "quality": "high",
+    "license": "CC BY-NC-SA 4.0",
+    "license_class": "non-commercial",
+    "mb": 121
+   },
+   {
+    "id": "en_US-ryan-medium",
+    "path": "en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY-NC-SA 4.0",
+    "license_class": "non-commercial",
+    "mb": 63
+   },
+   {
+    "id": "en_US-ryan-low",
+    "path": "en/en_US/ryan/low/en_US-ryan-low.onnx",
+    "quality": "low",
+    "license": "CC BY-NC-SA 4.0",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "et",
+  "name": "Estonian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.841,
+   "madlad": 0.877
+  },
+  "voices": [
+   {
+    "id": "et_EE-news-medium",
+    "path": "et/et_EE/news/medium/et_EE-news-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY (META-SHARE \"Available - Unrestricted Use\")",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "name": "Finnish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.847,
+   "madlad": 0.841
+  },
+  "voices": [
+   {
+    "id": "fi_FI-harri-medium",
+    "path": "fi/fi_FI/harri/medium/fi_FI-harri-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "fi_FI-harri-low",
+    "path": "fi/fi_FI/harri/low/fi_FI-harri-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 70
+   }
+  ]
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.864,
+   "madlad": 0.908
+  },
+  "voices": [
+   {
+    "id": "fr_FR-siwis-medium",
+    "path": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY 4.0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "fr_FR-gilles-medium",
+    "path": "fr/fr_FR/gilles/medium/fr_FR-gilles-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "fr_FR-mls-medium",
+    "path": "fr/fr_FR/mls/medium/fr_FR-mls-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY 4.0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "fr_FR-tom-medium",
+    "path": "fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx",
+    "quality": "medium",
+    "license": "AGPLv3",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "fr_FR-upmc-medium",
+    "path": "fr/fr_FR/upmc/medium/fr_FR-upmc-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "fr_FR-siwis-low",
+    "path": "fr/fr_FR/siwis/low/fr_FR-siwis-low.onnx",
+    "quality": "low",
+    "license": "CC-BY 4.0",
+    "license_class": "open",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "ff",
+  "name": "Fulah",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.096,
+   "madlad": 0.422
+  },
+  "voices": []
+ },
+ {
+  "code": "gl",
+  "name": "Galician",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.855,
+   "madlad": 0.88
+  },
+  "voices": []
+ },
+ {
+  "code": "lg",
+  "name": "Ganda",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.134,
+   "madlad": 0.44
+  },
+  "voices": []
+ },
+ {
+  "code": "ka",
+  "name": "Georgian",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.589,
+   "madlad": 0.442
+  },
+  "voices": [
+   {
+    "id": "ka_GE-natia-medium",
+    "path": "ka/ka_GE/natia/medium/ka_GE-natia-medium.onnx",
+    "quality": "medium",
+    "license": "See LICENSE file",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.865,
+   "madlad": 0.904
+  },
+  "voices": [
+   {
+    "id": "de_DE-thorsten-medium",
+    "path": "de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-kerstin-medium",
+    "path": "de/de_DE/kerstin/medium/de_DE-kerstin-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-mls-medium",
+    "path": "de/de_DE/mls/medium/de_DE-mls-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY 4.0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "de_DE-thorsten-high",
+    "path": "de/de_DE/thorsten/high/de_DE-thorsten-high.onnx",
+    "quality": "high",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "de_DE-thorsten_emotional-medium",
+    "path": "de/de_DE/thorsten_emotional/medium/de_DE-thorsten_emotional-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "de_DE-kerstin-low",
+    "path": "de/de_DE/kerstin/low/de_DE-kerstin-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-thorsten-low",
+    "path": "de/de_DE/thorsten/low/de_DE-thorsten-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-karlsson-low",
+    "path": "de/de_DE/karlsson/low/de_DE-karlsson-low.onnx",
+    "quality": "low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-ramona-low",
+    "path": "de/de_DE/ramona/low/de_DE-ramona-low.onnx",
+    "quality": "low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "de_DE-eva_k-x_low",
+    "path": "de/de_DE/eva_k/x_low/de_DE-eva_k-x_low.onnx",
+    "quality": "x_low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 21
+   },
+   {
+    "id": "de_DE-pavoque-low",
+    "path": "de/de_DE/pavoque/low/de_DE-pavoque-low.onnx",
+    "quality": "low",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "el",
+  "name": "Greek",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.837,
+   "madlad": 0.887
+  },
+  "voices": [
+   {
+    "id": "el_GR-rapunzelina-medium",
+    "path": "el/el_GR/rapunzelina/medium/el_GR-rapunzelina-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "el_GR-rapunzelina-low",
+    "path": "el/el_GR/rapunzelina/low/el_GR-rapunzelina-low.onnx",
+    "quality": "low",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "el_GR-joy-medium",
+    "path": "el/el_GR/joy/medium/el_GR-joy-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY-NC 4.0",
+    "license_class": "non-commercial",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "gu",
+  "name": "Gujarati",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.324,
+   "madlad": 0.844
+  },
+  "voices": [
+   {
+    "id": "gu_IN-google-medium",
+    "path": "gu/gu_IN/google/medium/gu_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "ht",
+  "name": "Haitian Creole",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.758,
+   "madlad": 0.817
+  },
+  "voices": []
+ },
+ {
+  "code": "ha",
+  "name": "Hausa",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.512,
+   "madlad": 0.521
+  },
+  "voices": []
+ },
+ {
+  "code": "he",
+  "name": "Hebrew",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.864,
+   "madlad": 0.86
+  },
+  "voices": [
+   {
+    "id": "he_IL-saspeech-medium",
+    "path": "he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx",
+    "quality": "medium",
+    "license": "See dataset URL",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "hi",
+  "name": "Hindi",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.816,
+   "madlad": 0.859
+  },
+  "voices": [
+   {
+    "id": "hi_IN-rohan-medium",
+    "path": "hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx",
+    "quality": "medium",
+    "license": "https://www.iitm.ac.in/donlab/indictts/downloads/license.pdf",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "hi_IN-pratham-medium",
+    "path": "hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 64
+   },
+   {
+    "id": "hi_IN-priyamvada-medium",
+    "path": "hi/hi_IN/priyamvada/medium/hi_IN-priyamvada-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "hu",
+  "name": "Hungarian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.836,
+   "madlad": 0.85
+  },
+  "voices": [
+   {
+    "id": "hu_HU-anna-medium",
+    "path": "hu/hu_HU/anna/medium/hu_HU-anna-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "hu_HU-berta-medium",
+    "path": "hu/hu_HU/berta/medium/hu_HU-berta-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "hu_HU-imre-medium",
+    "path": "hu/hu_HU/imre/medium/hu_HU-imre-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "is",
+  "name": "Icelandic",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.851,
+   "madlad": 0.89
+  },
+  "voices": [
+   {
+    "id": "is_IS-talromur-medium",
+    "path": "is/is_IS/talromur/medium/is_IS-talromur-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "is_IS-bui-medium",
+    "path": "is/is_IS/bui/medium/is_IS-bui-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 76
+   },
+   {
+    "id": "is_IS-salka-medium",
+    "path": "is/is_IS/salka/medium/is_IS-salka-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 76
+   },
+   {
+    "id": "is_IS-steinn-medium",
+    "path": "is/is_IS/steinn/medium/is_IS-steinn-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 76
+   },
+   {
+    "id": "is_IS-ugla-medium",
+    "path": "is/is_IS/ugla/medium/is_IS-ugla-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 76
+   }
+  ]
+ },
+ {
+  "code": "ig",
+  "name": "Igbo",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.489,
+   "madlad": 0.683
+  },
+  "voices": []
+ },
+ {
+  "code": "ilo",
+  "name": "Iloko",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.318,
+   "madlad": 0.49
+  },
+  "voices": []
+ },
+ {
+  "code": "id",
+  "name": "Indonesian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.859,
+   "madlad": 0.869
+  },
+  "voices": [
+   {
+    "id": "id_ID-news_tts-medium",
+    "path": "id/id_ID/news_tts/medium/id_ID-news_tts-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "ga",
+  "name": "Irish",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.149,
+   "madlad": 0.912
+  },
+  "voices": []
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.875,
+   "madlad": 0.887
+  },
+  "voices": [
+   {
+    "id": "it_IT-paola-medium",
+    "path": "it/it_IT/paola/medium/it_IT-paola-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "it_IT-serena-high",
+    "path": "it/it_IT/serena/high/it_IT-serena-high.onnx",
+    "quality": "high",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "it_IT-serena-medium",
+    "path": "it/it_IT/serena/medium/it_IT-serena-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "it_IT-riccardo-x_low",
+    "path": "it/it_IT/riccardo/x_low/it_IT-riccardo-x_low.onnx",
+    "quality": "x_low",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.78,
+   "madlad": 0.78
+  },
+  "voices": [
+   {
+    "id": "ja_JP-kokoro-medium",
+    "path": "ja/ja_JP/kokoro/medium/ja_JP-kokoro-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ja_JP-hi_fi_captain-medium",
+    "path": "ja/ja_JP/hi_fi_captain/medium/ja_JP-hi_fi_captain-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en",
+    "license_class": "non-commercial",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "jv",
+  "name": "Javanese",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.623,
+   "madlad": 0.415
+  },
+  "voices": []
+ },
+ {
+  "code": "kn",
+  "name": "Kannada",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.306,
+   "madlad": 0.822
+  },
+  "voices": [
+   {
+    "id": "kn_IN-google-medium",
+    "path": "kn/kn_IN/google/medium/kn_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "kk",
+  "name": "Kazakh",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.234,
+   "madlad": 0.722
+  },
+  "voices": [
+   {
+    "id": "kk_KZ-issai-high",
+    "path": "kk/kk_KZ/issai/high/kk_KZ-issai-high.onnx",
+    "quality": "high",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 128
+   },
+   {
+    "id": "kk_KZ-iseke-x_low",
+    "path": "kk/kk_KZ/iseke/x_low/kk_KZ-iseke-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 28
+   },
+   {
+    "id": "kk_KZ-raya-x_low",
+    "path": "kk/kk_KZ/raya/x_low/kk_KZ-raya-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "km",
+  "name": "Khmer",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.561,
+   "madlad": 0.713
+  },
+  "voices": []
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.837,
+   "madlad": 0.794
+  },
+  "voices": [
+   {
+    "id": "ko_KR-kss-medium",
+    "path": "ko/ko_KR/kss/medium/ko_KR-kss-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "lo",
+  "name": "Lao",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.369,
+   "madlad": 0.726
+  },
+  "voices": []
+ },
+ {
+  "code": "lv",
+  "name": "Latvian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.864,
+   "madlad": 0.9
+  },
+  "voices": [
+   {
+    "id": "lv_LV-aivars-medium",
+    "path": "lv/lv_LV/aivars/medium/lv_LV-aivars-medium.onnx",
+    "quality": "medium",
+    "license": "CC0 1.0 Universal",
+    "license_class": "open",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "ln",
+  "name": "Lingala",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.074,
+   "madlad": 0.879
+  },
+  "voices": []
+ },
+ {
+  "code": "lt",
+  "name": "Lithuanian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.876,
+   "madlad": 0.893
+  },
+  "voices": [
+   {
+    "id": "lt_LT-reginute1-medium",
+    "path": "lt/lt_LT/reginute1/medium/lt_LT-reginute1-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "lt_LT-ingute-medium",
+    "path": "lt/lt_LT/ingute/medium/lt_LT-ingute-medium.onnx",
+    "quality": "medium",
+    "license": "NewGenLTU Open RAIL-D License 1.0",
+    "license_class": "unclear",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "lb",
+  "name": "Luxembourgish",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.597,
+   "madlad": 0.334
+  },
+  "voices": [
+   {
+    "id": "lb_LU-marylux-medium",
+    "path": "lb/lb_LU/marylux/medium/lb_LU-marylux-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "mk",
+  "name": "Macedonian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.827,
+   "madlad": 0.859
+  },
+  "voices": []
+ },
+ {
+  "code": "mg",
+  "name": "Malagasy",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.675,
+   "madlad": 0.798
+  },
+  "voices": []
+ },
+ {
+  "code": "ms",
+  "name": "Malay",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.806,
+   "madlad": 0.844
+  },
+  "voices": []
+ },
+ {
+  "code": "ml",
+  "name": "Malayalam",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.698,
+   "madlad": 0.767
+  },
+  "voices": [
+   {
+    "id": "ml_IN-google-medium",
+    "path": "ml/ml_IN/google/medium/ml_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "ml_IN-arjun-medium",
+    "path": "ml/ml_IN/arjun/medium/ml_IN-arjun-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "ml_IN-meera-medium",
+    "path": "ml/ml_IN/meera/medium/ml_IN-meera-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "mr",
+  "name": "Marathi",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.729,
+   "madlad": 0.749
+  },
+  "voices": [
+   {
+    "id": "mr_IN-google-medium",
+    "path": "mr/mr_IN/google/medium/mr_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "mn",
+  "name": "Mongolian",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.464,
+   "madlad": 0.797
+  },
+  "voices": []
+ },
+ {
+  "code": "ne",
+  "name": "Nepali",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.207,
+   "madlad": 0.857
+  },
+  "voices": [
+   {
+    "id": "ne_NP-chitwan-medium",
+    "path": "ne/ne_NP/chitwan/medium/ne_NP-chitwan-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ne_NP-google-medium",
+    "path": "ne/ne_NP/google/medium/ne_NP-google-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-SA-4.0 International",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "ne_NP-google-x_low",
+    "path": "ne/ne_NP/google/x_low/ne_NP-google-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC-BY-SA-4.0 International",
+    "license_class": "open",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "ns",
+  "name": "Northern Sotho",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.18,
+   "madlad": 0.551
+  },
+  "voices": []
+ },
+ {
+  "code": "no",
+  "name": "Norwegian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.88,
+   "madlad": 0.897
+  },
+  "voices": [
+   {
+    "id": "no_NO-nvcc-medium",
+    "path": "no/no_NO/nvcc/medium/no_NO-nvcc-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "no_NO-talesyntese-medium",
+    "path": "no/no_NO/talesyntese/medium/no_NO-talesyntese-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "oc",
+  "name": "Occitan",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.703,
+   "madlad": 0.719
+  },
+  "voices": []
+ },
+ {
+  "code": "or",
+  "name": "Odia",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.172,
+   "madlad": 0.842
+  },
+  "voices": []
+ },
+ {
+  "code": "ps",
+  "name": "Pashto",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.603,
+   "madlad": 0.794
+  },
+  "voices": []
+ },
+ {
+  "code": "fa",
+  "name": "Persian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.832,
+   "madlad": 0.765
+  },
+  "voices": [
+   {
+    "id": "fa_IR-amir-medium",
+    "path": "fa/fa_IR/amir/medium/fa_IR-amir-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "fa_IR-ganji-medium",
+    "path": "fa/fa_IR/ganji/medium/fa_IR-ganji-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "fa_IR-ganji_adabi-medium",
+    "path": "fa/fa_IR/ganji_adabi/medium/fa_IR-ganji_adabi-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "fa_IR-reza_ibrahim-medium",
+    "path": "fa/fa_IR/reza_ibrahim/medium/fa_IR-reza_ibrahim-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "fa_IR-gyro-medium",
+    "path": "fa/fa_IR/gyro/medium/fa_IR-gyro-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "fa_IR-magnoliasis-medium",
+    "path": "fa/fa_IR/magnoliasis/medium/fa_IR-magnoliasis-medium.onnx",
+    "quality": "medium",
+    "license": "**None.** The dataset has no license: its Kaggle page lists the license as \"Unknown\", and it does not say who the speaker is or where the recordings came from.",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "pl",
+  "name": "Polish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.796,
+   "madlad": 0.864
+  },
+  "voices": [
+   {
+    "id": "pl_PL-darkman-medium",
+    "path": "pl/pl_PL/darkman/medium/pl_PL-darkman-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pl_PL-gosia-medium",
+    "path": "pl/pl_PL/gosia/medium/pl_PL-gosia-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pl_PL-mc_speech-medium",
+    "path": "pl/pl_PL/mc_speech/medium/pl_PL-mc_speech-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "pt",
+  "name": "Portuguese",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.855,
+   "madlad": 0.887
+  },
+  "voices": [
+   {
+    "id": "pt_BR-faber-medium",
+    "path": "pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pt_BR-cadu-medium",
+    "path": "pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pt_BR-edresson-medium",
+    "path": "pt/pt_BR/edresson/medium/pt_BR-edresson-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pt_BR-jeff-medium",
+    "path": "pt/pt_BR/jeff/medium/pt_BR-jeff-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "pt_PT-tugão-medium",
+    "path": "pt/pt_PT/tugão/medium/pt_PT-tugão-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "pa",
+  "name": "Punjabi",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.45,
+   "madlad": 0.832
+  },
+  "voices": []
+ },
+ {
+  "code": "ro",
+  "name": "Romanian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.846,
+   "madlad": 0.873
+  },
+  "voices": [
+   {
+    "id": "ro_RO-mihai-medium",
+    "path": "ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "ru",
+  "name": "Russian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.844,
+   "madlad": 0.861
+  },
+  "voices": [
+   {
+    "id": "ru_RU-denis-medium",
+    "path": "ru/ru_RU/denis/medium/ru_RU-denis-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ru_RU-dmitri-medium",
+    "path": "ru/ru_RU/dmitri/medium/ru_RU-dmitri-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ru_RU-natasha-medium",
+    "path": "ru/ru_RU/natasha/medium/ru_RU-natasha-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY 4.0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "ru_RU-irina-medium",
+    "path": "ru/ru_RU/irina/medium/ru_RU-irina-medium.onnx",
+    "quality": "medium",
+    "license": "Unknown",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "ru_RU-ruslan-medium",
+    "path": "ru/ru_RU/ruslan/medium/ru_RU-ruslan-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "gd",
+  "name": "Scottish Gaelic",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.262,
+   "madlad": 0.847
+  },
+  "voices": []
+ },
+ {
+  "code": "sr",
+  "name": "Serbian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.877,
+   "madlad": 0.863
+  },
+  "voices": [
+   {
+    "id": "sr_RS-serbski_institut-medium",
+    "path": "sr/sr_RS/serbski_institut/medium/sr_RS-serbski_institut-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "sd",
+  "name": "Sindhi",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.523,
+   "madlad": 0.573
+  },
+  "voices": []
+ },
+ {
+  "code": "si",
+  "name": "Sinhala",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.743,
+   "madlad": 0.808
+  },
+  "voices": [
+   {
+    "id": "si_LK-google-medium",
+    "path": "si/si_LK/google/medium/si_LK-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "sk",
+  "name": "Slovak",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.883,
+   "madlad": 0.898
+  },
+  "voices": [
+   {
+    "id": "sk_SK-lili-medium",
+    "path": "sk/sk_SK/lili/medium/sk_SK-lili-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "sl",
+  "name": "Slovenian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.86,
+   "madlad": 0.89
+  },
+  "voices": [
+   {
+    "id": "sl_SI-artur-medium",
+    "path": "sl/sl_SI/artur/medium/sl_SI-artur-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_class": "open",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "so",
+  "name": "Somali",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.386,
+   "madlad": 0.743
+  },
+  "voices": []
+ },
+ {
+  "code": "es",
+  "name": "Spanish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.867,
+   "madlad": 0.903
+  },
+  "voices": [
+   {
+    "id": "es_ES-davefx-medium",
+    "path": "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "es_AR-daniela-high",
+    "path": "es/es_AR/daniela/high/es_AR-daniela-high.onnx",
+    "quality": "high",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "es_ES-carlfm-medium",
+    "path": "es/es_ES/carlfm/medium/es_ES-carlfm-medium.onnx",
+    "quality": "medium",
+    "license": "Public domain",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "es_ES-sharvard-medium",
+    "path": "es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx",
+    "quality": "medium",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "es_MX-ald-medium",
+    "path": "es/es_MX/ald/medium/es_MX-ald-medium.onnx",
+    "quality": "medium",
+    "license": "http://unlicense.org",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "es_MX-claude-high",
+    "path": "es/es_MX/claude/high/es_MX-claude-high.onnx",
+    "quality": "high",
+    "license": "apache-2.0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "es_MX-ald-x_low",
+    "path": "es/es_MX/ald/x_low/es_MX-ald-x_low.onnx",
+    "quality": "x_low",
+    "license": "Not stated",
+    "license_class": "unclear",
+    "mb": 21
+   }
+  ]
+ },
+ {
+  "code": "su",
+  "name": "Sundanese",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.528,
+   "madlad": 0.588
+  },
+  "voices": []
+ },
+ {
+  "code": "sw",
+  "name": "Swahili",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.753,
+   "madlad": 0.896
+  },
+  "voices": [
+   {
+    "id": "sw_CD-lanfrica-medium",
+    "path": "sw/sw_CD/lanfrica/medium/sw_CD-lanfrica-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "ss",
+  "name": "Swati",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.292,
+   "madlad": 0.727
+  },
+  "voices": []
+ },
+ {
+  "code": "sv",
+  "name": "Swedish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.892,
+   "madlad": 0.89
+  },
+  "voices": [
+   {
+    "id": "sv_SE-nst-medium",
+    "path": "sv/sv_SE/nst/medium/sv_SE-nst-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "sv_SE-alma-medium",
+    "path": "sv/sv_SE/alma/medium/sv_SE-alma-medium.onnx",
+    "quality": "medium",
+    "license": "Not stated",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "sv_SE-lisa-medium",
+    "path": "sv/sv_SE/lisa/medium/sv_SE-lisa-medium.onnx",
+    "quality": "medium",
+    "license": "Not stated",
+    "license_class": "unclear",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "tl",
+  "name": "Tagalog",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.656,
+   "madlad": 0.796
+  },
+  "voices": []
+ },
+ {
+  "code": "ta",
+  "name": "Tamil",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.625,
+   "madlad": 0.76
+  },
+  "voices": [
+   {
+    "id": "ta_IN-google-medium",
+    "path": "ta/ta_IN/google/medium/ta_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   }
+  ]
+ },
+ {
+  "code": "te",
+  "name": "Telugu",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "madlad": 0.835
+  },
+  "voices": [
+   {
+    "id": "te_IN-google-medium",
+    "path": "te/te_IN/google/medium/te_IN-google-medium.onnx",
+    "quality": "medium",
+    "license": "Attribution-ShareAlike 4.0 International",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "te_IN-padmavathi-medium",
+    "path": "te/te_IN/padmavathi/medium/te_IN-padmavathi-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "te_IN-venkatesh-medium",
+    "path": "te/te_IN/venkatesh/medium/te_IN-venkatesh-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY-4.0",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "te_IN-maya-medium",
+    "path": "te/te_IN/maya/medium/te_IN-maya-medium.onnx",
+    "quality": "medium",
+    "license": "www.iitm.ac.in/donlab/indictts/downloads/license.pdf",
+    "license_class": "unclear",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "th",
+  "name": "Thai",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.796,
+   "madlad": 0.773
+  },
+  "voices": [
+   {
+    "id": "th_TH-tsync2-medium",
+    "path": "th/th_TH/tsync2/medium/th_TH-tsync2-medium.onnx",
+    "quality": "medium",
+    "license": "CC BY-NC-SA 3.0 (**non-commercial**)",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "tn",
+  "name": "Tswana",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.153,
+   "madlad": 0.487
+  },
+  "voices": []
+ },
+ {
+  "code": "tr",
+  "name": "Turkish",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.789,
+   "madlad": 0.808
+  },
+  "voices": [
+   {
+    "id": "tr_TR-dfki-medium",
+    "path": "tr/tr_TR/dfki/medium/tr_TR-dfki-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_class": "non-commercial",
+    "mb": 63
+   }
+  ]
+ },
+ {
+  "code": "uk",
+  "name": "Ukrainian",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.831,
+   "madlad": 0.846
+  },
+  "voices": [
+   {
+    "id": "uk_UA-lada-medium",
+    "path": "uk/uk_UA/lada/medium/uk_UA-lada-medium.onnx",
+    "quality": "medium",
+    "license": "Apache 2.0",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "uk_UA-mykyta-high",
+    "path": "uk/uk_UA/mykyta/high/uk_UA-mykyta-high.onnx",
+    "quality": "high",
+    "license": "Apache 2.0",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "uk_UA-oleksa-high",
+    "path": "uk/uk_UA/oleksa/high/uk_UA-oleksa-high.onnx",
+    "quality": "high",
+    "license": "Apache 2.0",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "uk_UA-tetiana-high",
+    "path": "uk/uk_UA/tetiana/high/uk_UA-tetiana-high.onnx",
+    "quality": "high",
+    "license": "Apache 2.0",
+    "license_class": "open",
+    "mb": 114
+   },
+   {
+    "id": "uk_UA-ukrainian_tts-medium",
+    "path": "uk/uk_UA/ukrainian_tts/medium/uk_UA-ukrainian_tts-medium.onnx",
+    "quality": "medium",
+    "license": "CC0",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "uk_UA-lada-x_low",
+    "path": "uk/uk_UA/lada/x_low/uk_UA-lada-x_low.onnx",
+    "quality": "x_low",
+    "license": "Apache 2.0",
+    "license_class": "open",
+    "mb": 21
+   }
+  ]
+ },
+ {
+  "code": "ur",
+  "name": "Urdu",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.787,
+   "madlad": 0.793
+  },
+  "voices": [
+   {
+    "id": "ur_PK-aegis_female-medium",
+    "path": "ur/ur_PK/aegis_female/medium/ur_PK-aegis_female-medium.onnx",
+    "quality": "medium",
+    "license": "mit",
+    "license_class": "open",
+    "mb": 64
+   },
+   {
+    "id": "ur_PK-fasih-medium",
+    "path": "ur/ur_PK/fasih/medium/ur_PK-fasih-medium.onnx",
+    "quality": "medium",
+    "license": "mit",
+    "license_class": "open",
+    "mb": 65
+   }
+  ]
+ },
+ {
+  "code": "uz",
+  "name": "Uzbek",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.284,
+   "madlad": 0.648
+  },
+  "voices": []
+ },
+ {
+  "code": "vi",
+  "name": "Vietnamese",
+  "source": true,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.855,
+   "madlad": 0.857
+  },
+  "voices": [
+   {
+    "id": "vi_VN-vais1000-medium",
+    "path": "vi/vi_VN/vais1000/medium/vi_VN-vais1000-medium.onnx",
+    "quality": "medium",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_class": "open",
+    "mb": 63
+   },
+   {
+    "id": "vi_VN-25hours_single-low",
+    "path": "vi/vi_VN/25hours_single/low/vi_VN-25hours_single-low.onnx",
+    "quality": "low",
+    "license": "Unknown",
+    "license_class": "unclear",
+    "mb": 63
+   },
+   {
+    "id": "vi_VN-vivos-x_low",
+    "path": "vi/vi_VN/vivos/x_low/vi_VN-vivos-x_low.onnx",
+    "quality": "x_low",
+    "license": "CC BY-NC-SA 4.0",
+    "license_class": "non-commercial",
+    "mb": 28
+   }
+  ]
+ },
+ {
+  "code": "cy",
+  "name": "Welsh",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.426,
+   "madlad": 0.906
+  },
+  "voices": [
+   {
+    "id": "cy_GB-bu_tts-medium",
+    "path": "cy/cy_GB/bu_tts/medium/cy_GB-bu_tts-medium.onnx",
+    "quality": "medium",
+    "license": "CC-BY",
+    "license_class": "open",
+    "mb": 77
+   },
+   {
+    "id": "cy_GB-gwryw_gogleddol-medium",
+    "path": "cy/cy_GB/gwryw_gogleddol/medium/cy_GB-gwryw_gogleddol-medium.onnx",
+    "quality": "medium",
+    "license": "See URL",
+    "license_class": "unclear",
+    "mb": 64
+   }
+  ]
+ },
+ {
+  "code": "fy",
+  "name": "Western Frisian",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.612,
+   "madlad": 0.586
+  },
+  "voices": []
+ },
+ {
+  "code": "wo",
+  "name": "Wolof",
+  "source": false,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.103,
+   "madlad": 0.241
+  },
+  "voices": []
+ },
+ {
+  "code": "xh",
+  "name": "Xhosa",
+  "source": false,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.554,
+   "madlad": 0.635
+  },
+  "voices": []
+ },
+ {
+  "code": "yi",
+  "name": "Yiddish",
+  "source": true,
+  "translation": "weak",
+  "scores": {
+   "m2m": 0.511,
+   "madlad": 0.446
+  },
+  "voices": []
+ },
+ {
+  "code": "yo",
+  "name": "Yoruba",
+  "source": true,
+  "translation": "poor",
+  "scores": {
+   "m2m": 0.383,
+   "madlad": 0.549
+  },
+  "voices": []
+ },
+ {
+  "code": "zu",
+  "name": "Zulu",
+  "source": false,
+  "translation": "good",
+  "scores": {
+   "m2m": 0.542,
+   "madlad": 0.653
+  },
+  "voices": []
+ }
+]

@@ -1,0 +1,387 @@
+{
+ "af": {
+  "voice": "af_ZA-google-medium",
+  "text": "Vandag gaan ons die ou stad besoek en koffie by die rivier drink.",
+  "seconds": 3.3,
+  "heard": "Vandaag gaan ons die oude stad besoek en koffie by die rivierdrink.",
+  "match": 0.97
+ },
+ "sq": {
+  "voice": "sq_AL-edon-medium",
+  "text": "Sot do të vizitojmë qytetin e vjetër dhe do të pimë kafe pranë lumit.",
+  "seconds": 3.6,
+  "heard": "Sot do të vizitojnë qytetin e vjetër dhe do të pim kafe pran lumit.",
+  "match": 0.96
+ },
+ "ar": {
+  "voice": "ar_JO-clartts-medium",
+  "text": "اليوم سنقوم بزيارة المدينة القديمة وتناول القهوة عند النهر.",
+  "seconds": 4.3,
+  "heard": "اليوم سنقوم بزيارة المدينة القديمة وتناول القهوة عند النهر",
+  "match": 1.0
+ },
+ "hy": {
+  "voice": "hy_AM-gor-medium",
+  "text": "Այսօր մենք կցանկան ենք տեսնել Old Town-ը եւ խմել գիշերային կոճակը.",
+  "seconds": 4.9,
+  "heard": "Այսոր մենք կծանկան ենք տեսնել ոտ տանը և խմել ու դիշեր այն կոճակը։",
+  "match": 0.8
+ },
+ "bn": {
+  "voice": "bn_BD-google-medium",
+  "text": "আজ আমরা পুরনো শহর পরিদর্শন করব এবং নদীর পাশে কফি পান করব।",
+  "seconds": 4.3,
+  "heard": "আজ আম্রা পুরনো সহোর পরিদশন করোব এবং নদির পাশে কফি পান করো।",
+  "match": 0.94
+ },
+ "bg": {
+  "voice": "bg_BG-dimitar-medium",
+  "text": "Днес ще посетим стария град и ще пием кафе край реката.",
+  "seconds": 2.9,
+  "heard": "Днес ще посетим Стария град и ще пием кафе кререката.",
+  "match": 0.97
+ },
+ "ca": {
+  "voice": "ca_ES-upc_ona-medium",
+  "text": "Avui anirem a visitar la ciutat vella i beure cafè al costat del riu.",
+  "seconds": 3.9,
+  "heard": "Avui anirem a visitar la ciutat vella i veure cafè al costat del riu.",
+  "match": 0.98
+ },
+ "zh": {
+  "voice": "zh_CN-chaowen-medium",
+  "text": "早上好!今天我们要去参观老城,在河边喝咖啡。",
+  "seconds": 4.6,
+  "heard": "早上好,今天我们要去参观脑城,在河边喝咖啡。",
+  "match": 0.95
+ },
+ "cs": {
+  "voice": "cs_CZ-jirka-medium",
+  "text": "Dneska se chystáme navštívit staré město a popíjet kávu u řeky.",
+  "seconds": 5.6,
+  "heard": "Dneska se chystáme navštívit staré město a popijet kávu u řeky.",
+  "match": 0.98
+ },
+ "da": {
+  "voice": "da_DK-talesyntese-medium",
+  "text": "I dag besøger vi den gamle by og drikker kaffe ved floden.",
+  "seconds": 3.0,
+  "heard": "I dag besøger vi den gamle by og drikker kaffe ved floden.",
+  "match": 1.0
+ },
+ "nl": {
+  "voice": "nl_NL-alex-medium",
+  "text": "Vandaag gaan we de oude stad bezoeken en koffie drinken aan de rivier.",
+  "seconds": 3.0,
+  "heard": "Vandaag gaan we de oude stad bezoeken en koffie drinken aan de rivier.",
+  "match": 1.0
+ },
+ "en": {
+  "voice": "en_US-bryce-medium",
+  "text": "Good morning. Today we are going to visit the old city and drink coffee by the river.",
+  "seconds": 6.1,
+  "heard": "Good morning, today we are going to visit the old city and drink coffee by the river.",
+  "match": 1.0
+ },
+ "et": {
+  "voice": "et_EE-news-medium",
+  "text": "Täna käime vanalinnas ja joome jõe ääres kohvi.",
+  "seconds": 2.6,
+  "heard": "Täna käime vanalinnas ja joome ju ääres kohvi.",
+  "match": 0.96
+ },
+ "fi": {
+  "voice": "fi_FI-harri-medium",
+  "text": "Tänään käymme vanhassa kaupungissa ja juomme kahvia joen rannalla.",
+  "seconds": 4.2,
+  "heard": "Tänään käymme vanhassa kaupungissa ja juomme kahvia joen rannalla.",
+  "match": 1.0
+ },
+ "fr": {
+  "voice": "fr_FR-siwis-medium",
+  "text": "Aujourd’hui, nous allons visiter la vieille ville et boire du café au bord de la rivière.",
+  "seconds": 4.1,
+  "heard": "Aujourd'hui, nous allons visiter la vieille ville et boire du café au bord de la rivière.",
+  "match": 1.0
+ },
+ "ka": {
+  "voice": "ka_GE-natia-medium",
+  "text": "დღეს ჩვენ ვიზიტივებთ ძველი ქალაქი და იღებთ კაფე რევოლში.",
+  "seconds": 4.0,
+  "heard": "ისისს, სრრი შეს, ჭისუსსულეს.",
+  "match": 0.09
+ },
+ "de": {
+  "voice": "de_DE-thorsten-medium",
+  "text": "Heute besuchen wir die Altstadt und trinken Kaffee am Fluss.",
+  "seconds": 2.9,
+  "heard": "Heute besuchen wir die Altstadt und trinken Kaffee am Fluss.",
+  "match": 1.0
+ },
+ "el": {
+  "voice": "el_GR-rapunzelina-medium",
+  "text": "Καλημέρα.Σήμερα θα επισκεφθούμε την παλιά πόλη και θα πιούμε καφέ δίπλα στο ποτάμι.",
+  "seconds": 4.5,
+  "heard": "Καλημέρα τελεία, σήμερα θα επισκεφτούμε την παλιά πόλη και θα πιούμε καφέ δίπρος το ποτάμι.",
+  "match": 0.9
+ },
+ "gu": {
+  "voice": "gu_IN-google-medium",
+  "text": "આ પણ વાંચો: બૉલીવુડ અભિનેત્રીએ કરી દીધી એક્ટિંગ, જાણો શું છે કેવો રહેશે તમારો આજનો દિવસ",
+  "seconds": 6.1,
+  "heard": "આ પણ વાચો, બોલીવુડ અભીને ત્રીએ કરી દીતી એક્ટેન જાણો સું છે કેવો રહેશે તમારો આજનો દીવસ્�",
+  "match": 0.93
+ },
+ "he": {
+  "voice": "he_IL-saspeech-medium",
+  "text": "היום אנחנו הולכים לבקר בעיר העתיקה ולשתות קפה ליד הנהר.",
+  "seconds": 3.1,
+  "heard": "היום אנחנו הולכים לבקר בעיר העתיקה ולשתות כפה ליד הנהר,",
+  "match": 0.98
+ },
+ "hi": {
+  "voice": "hi_IN-rohan-medium",
+  "text": "आज हम प्राचीन शहर का दौरा करेंगे और नदी के किनारे कॉफी पीते हैं।",
+  "seconds": 4.9,
+  "heard": "आज हम प्राचीन शहर का दौरा करेंगे और नदी के किनारे कौफी पीते हैं।",
+  "match": 1.0
+ },
+ "hu": {
+  "voice": "hu_HU-anna-medium",
+  "text": "Ma meglátogatjuk a régi várost, és kávét iszunk a folyón.",
+  "seconds": 3.1,
+  "heard": "Ma meglátogatjuk a régi várost, és kávét iszunk a folyón.",
+  "match": 1.0
+ },
+ "is": {
+  "voice": "is_IS-talromur-medium",
+  "text": "Góðan morgun, í dag erum við að fara að heimsækja Gamla borgina og drekka kaffi á ströndinni.",
+  "seconds": 5.0,
+  "heard": "Góðan morgun, í dag erum við að fara að heinsækja gamla borgina og drekka kaffi á strandinni.",
+  "match": 0.97
+ },
+ "id": {
+  "voice": "id_ID-news_tts-medium",
+  "text": "Hari ini kami akan mengunjungi kota tua dan minum kopi di tepi sungai.",
+  "seconds": 4.8,
+  "heard": "Hari ini kami akan mengunjungi kota tua dan minum kopi di tepi sungai.",
+  "match": 1.0
+ },
+ "it": {
+  "voice": "it_IT-paola-medium",
+  "text": "Buongiorno, oggi andiamo a visitare la città vecchia e bere un caffè sul fiume.",
+  "seconds": 3.7,
+  "heard": "Buongiorno, oggi andiamo a visitare la città vecchia e bere un caffè sul fiume.",
+  "match": 1.0
+ },
+ "ja": {
+  "voice": "ja_JP-kokoro-medium",
+  "text": "今日は、旧市街を訪れ、川でコーヒーを飲む予定です。",
+  "seconds": 3.6,
+  "heard": "今日は旧市街を訪れ、川でコーヒーを飲む予定です。",
+  "match": 1.0
+ },
+ "kn": {
+  "voice": "kn_IN-google-medium",
+  "text": "Good morning.Today we're going to visit the old city and drink coffee by the river.ಇದನ್ನು ಓದಿ:",
+  "seconds": 5.3,
+  "heard": "ಗುದ್ ಮೋನಿಂ್ ಉರವರವತ್ದೇವಿ ಗವಿಂತ್ವೆ ಸಿತಿ ಅಂದು ದ್ರಿಂ ಕಷಿಬಾಯವ್ ಉರವಾಯವ್ ಉರವವಿದನ್ನು ಓದಿ.",
+  "match": 0.09
+ },
+ "kk": {
+  "voice": "kk_KZ-issai-high",
+  "text": "Happy New Year Жаңа сөздермен танысу, Jingle bells өлеңін жаттау.",
+  "seconds": 7.9,
+  "heard": "қапы мүй оғы жаңа сөздермен танысу жүңгіл бірліз өлеңін жаттау",
+  "match": 0.58
+ },
+ "ko": {
+  "voice": "ko_KR-kss-medium",
+  "text": "오늘은 오래된 도시를 방문하고 강 옆에서 커피를 마실 예정입니다.",
+  "seconds": 4.9,
+  "heard": "오늘은 오래된 도시를 방문하고 강 옆에서 커피를 마실 예정입니다.",
+  "match": 1.0
+ },
+ "lv": {
+  "voice": "lv_LV-aivars-medium",
+  "text": "Labdien, šodien mēs dosimies apmeklēt vecpilsētu un dzert kafiju pie upes.",
+  "seconds": 5.7,
+  "heard": "Labdien, šodien mēs dosimies atmeklēt pēc pilsētu un dzert kafiju pievupes.",
+  "match": 0.94
+ },
+ "lt": {
+  "voice": "lt_LT-reginute1-medium",
+  "text": "Šiandien keliausime aplankyti senąjį miestą ir išgerti kavos prie upės.",
+  "seconds": 4.0,
+  "heard": "Šiandien keliausime aplankyti seną į miestą ir išgerti kavos priupės.",
+  "match": 0.98
+ },
+ "lb": {
+  "voice": "lb_LU-marylux-medium",
+  "text": "Good Morning. - D'Dauer gëtt an der Altstadt besicht a kafen am Fluss.",
+  "seconds": 3.1,
+  "heard": "Good morning, dauget an der Altstadt besicht Akafen am Fluss.",
+  "match": 0.94
+ },
+ "ml": {
+  "voice": "ml_IN-google-medium",
+  "text": "ഇന്നലെ ഞങ്ങൾ പുരാതന നഗരത്തെ കാണുകയും നദിയിൽ കാപ്പി കുടിക്കുകയും ചെയ്യും.",
+  "seconds": 3.8,
+  "heard": "ഇനലേ നിനനല പുരാദന നദരത്തെ കാണതിയിം നദില് കാപി കുടിക്കിയിം ചീയിം ചീയിം.",
+  "match": 0.73
+ },
+ "mr": {
+  "voice": "mr_IN-google-medium",
+  "text": "आज आम्ही प्राचीन शहराचा दौरा करणार आहोत आणि नदीच्या बाजूने कॉफी पिणार आहोत.",
+  "seconds": 5.1,
+  "heard": "आज आमी प्राचीन शहराचा दौरा करनार आहोत, आणी नदीचा बाजुने कफ्री पेनार आहोत.",
+  "match": 0.91
+ },
+ "ne": {
+  "voice": "ne_NP-chitwan-medium",
+  "text": "यसकारण यहाँ धेरै सवारी रोकिन्छन्, यात्रुले खाना र नास्तासमेत खान्छन् ।",
+  "seconds": 3.7,
+  "heard": "ये श्कारन यहा तेरे सवाई इरो किन्चन, या तुरूली गाना रन्नास्ता समित गान्चन.",
+  "match": 0.74
+ },
+ "no": {
+  "voice": "no_NO-nvcc-medium",
+  "text": "I dag skal vi besøke gamlebyen og drikke kaffe ved elven.",
+  "seconds": 2.7,
+  "heard": "I dag skal vi besøke gamlebyen og drikke kaffevelen.",
+  "match": 0.97
+ },
+ "fa": {
+  "voice": "fa_IR-amir-medium",
+  "text": "امروز می خواهیم به شهر قدیمی برویم و قهوه را در کنار رودخانه بنوشیم.",
+  "seconds": 4.1,
+  "heard": "امروز میخواییم به شهر قدیمی برویم و قهوه را در کنار رودخونه بموشه.",
+  "match": 0.92
+ },
+ "pl": {
+  "voice": "pl_PL-darkman-medium",
+  "text": "Dziś zwiedzamy Stare Miasto i pijemy kawę przy rzece.",
+  "seconds": 3.7,
+  "heard": "Dziś zwiedziamy Stare Miasto i pijemy kawę przy rzece.",
+  "match": 0.99
+ },
+ "pt": {
+  "voice": "pt_BR-faber-medium",
+  "text": "Hoje vamos visitar a cidade velha e tomar café junto ao rio.",
+  "seconds": 3.5,
+  "heard": "Hoje vamos visitar a Cidade Veia e tomar café junto ao Rio.",
+  "match": 0.97
+ },
+ "ro": {
+  "voice": "ro_RO-mihai-medium",
+  "text": "Bună dimineață.Astăzi vom vizita orașul vechi și vom bea cafea pe malul râului.",
+  "seconds": 4.9,
+  "heard": "Bună dimineață, punct, astăzi vom vizita orașul vechi și vom bea cafea pe malul rurului.",
+  "match": 0.94
+ },
+ "ru": {
+  "voice": "ru_RU-denis-medium",
+  "text": "Доброе утро.Сегодня мы собираемся посетить старый город и выпить кофе у реки.",
+  "seconds": 4.7,
+  "heard": "Доброе утро! Сегодня мы собираемся посетить старый город и выпить кофе у реки.",
+  "match": 1.0
+ },
+ "sr": {
+  "voice": "sr_RS-serbski_institut-medium",
+  "text": "Данас ћемо посетити стари град и попити кафу поред реке.",
+  "seconds": 6.6,
+  "heard": "Danas šemo posetite stari grati popite, kafu pored reke.",
+  "match": 0.0
+ },
+ "si": {
+  "voice": "si_LK-google-medium",
+  "text": "අද අපි පැරණි නගරය සංචාරය කර ගඟේ කෝපි බොන්න යනවා.",
+  "seconds": 3.5,
+  "heard": "अध्ध अपिपैरनी नगरे संचारे कर गांगी कोपी बोणने अनवा",
+  "match": 0.0
+ },
+ "sk": {
+  "voice": "sk_SK-lili-medium",
+  "text": "Dobrý deň, dnes sa chystáme navštíviť staré mesto a piť kávu pri rieke.",
+  "seconds": 4.2,
+  "heard": "Dobrý deň, mne sa chystá na navštíviť staré mesto a piť kávu pri rieke.",
+  "match": 0.94
+ },
+ "sl": {
+  "voice": "sl_SI-artur-medium",
+  "text": "Danes bomo obiskali staro mestno jedro in popili kavo ob reki.",
+  "seconds": 4.3,
+  "heard": "Danes bomo obiskali staromestno jedro in popili kavo obreti.",
+  "match": 0.98
+ },
+ "es": {
+  "voice": "es_ES-davefx-medium",
+  "text": "Hoy vamos a visitar la ciudad vieja y tomar café junto al río.",
+  "seconds": 3.1,
+  "heard": "Hoy vamos a visitar la ciudad vieja y tomar café junto al río.",
+  "match": 1.0
+ },
+ "sw": {
+  "voice": "sw_CD-lanfrica-medium",
+  "text": "Leo tunakwenda kutembelea mji wa kale na kunywa kahawa karibu na mto.",
+  "seconds": 3.5,
+  "heard": "Leo tunakuenda kutembelea mji wakale na kunyoka hawa karibu na mto.",
+  "match": 0.96
+ },
+ "sv": {
+  "voice": "sv_SE-nst-medium",
+  "text": "Idag ska vi besöka Gamla stan och dricka kaffe vid floden.",
+  "seconds": 3.8,
+  "heard": "Idag ska vi besöka Gamla stan och dricka kaffe vid floden.",
+  "match": 1.0
+ },
+ "ta": {
+  "voice": "ta_IN-google-medium",
+  "text": "இன்று நாங்கள் பழைய நகரத்தைப் பார்க்கும் போது மழையில் காபி சாப்பிடுவோம்.",
+  "seconds": 4.3,
+  "heard": "இன்று நாங்கள் பழைய நகரத்தை பார்க்கும் போது மழையில் காவி சாப்பிடுவோம்.",
+  "match": 0.96
+ },
+ "th": {
+  "voice": "th_TH-tsync2-medium",
+  "text": "สวัสดี. วันนี้เราจะไปเยี่ยมชมเมืองเก่าและดื่มกาแฟที่แม่น้ํา",
+  "seconds": 6.4,
+  "heard": "สวัสดี วันนี้เราจะไปเยี่ยมชมเมืองเก่าและดื่มกาแฟที่แม่น้ำ",
+  "match": 1.0
+ },
+ "tr": {
+  "voice": "tr_TR-dfki-medium",
+  "text": "Günaydın, bugün nehir kenarında kahve içmeye gideceğiz.",
+  "seconds": 3.4,
+  "heard": "Günaydın, bugün nehir kenarında kahve içmeye gideceğiz.",
+  "match": 1.0
+ },
+ "uk": {
+  "voice": "uk_UA-lada-medium",
+  "text": "Сьогодні ми збираємося відвідати старе місто і випити каву біля річки.",
+  "seconds": 4.0,
+  "heard": "Сьогодні ми збираємося відвідати старе місто і випити каву біля річки.",
+  "match": 1.0
+ },
+ "ur": {
+  "voice": "ur_PK-aegis_female-medium",
+  "text": "آج ہم قدیم شہر کا دورہ کریں گے اور روداد کی طرف سے کافی پیتے ہیں.",
+  "seconds": 4.8,
+  "heard": "آج ہم قدیم شہر کا دورہ کریں گے  اور رودات کی طرف سے کافی پیتے ہیں",
+  "match": 0.98
+ },
+ "vi": {
+  "voice": "vi_VN-vais1000-medium",
+  "text": "Chào buổi sáng.Hôm nay chúng tôi sẽ ghé thăm thành phố cổ và uống cà phê bên sông.",
+  "seconds": 4.3,
+  "heard": "Chào buổi sáng chấm hôm nay chúng tôi sẽ ghé thăng thành phố Cổ và uống cà phê bên sông.",
+  "match": 0.95
+ },
+ "cy": {
+  "voice": "cy_GB-bu_tts-medium",
+  "text": "Yn ôl y dydd, byddwn yn mynd i'r ddinas gwreiddiol a drin coffi o'r rwyf.",
+  "seconds": 4.8,
+  "heard": "Yn ôl y dydd, byddwn yn mynd i'r ddinas gwreiddiol at ein coffio'r rwyf.",
+  "match": 0.96
+ }
+}

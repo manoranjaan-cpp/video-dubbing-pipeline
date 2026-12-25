@@ -1,0 +1,1785 @@
+{
+ "af": {
+  "m2m": {
+   "score": 0.908,
+   "back_m2m": 0.88,
+   "back_madlad": 0.936,
+   "untranslated": 0,
+   "example": "My broer werk in 'n hospitaal naby die rivier.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.901,
+   "back_m2m": 0.871,
+   "back_madlad": 0.931,
+   "untranslated": 0,
+   "example": "My broer werk in 'n hospitaal naby die rivier",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "sq": {
+  "m2m": {
+   "score": 0.861,
+   "back_m2m": 0.849,
+   "back_madlad": 0.873,
+   "untranslated": 0,
+   "example": "Vëllai im punon në një spital pranë lumit.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.86,
+   "back_m2m": 0.852,
+   "back_madlad": 0.868,
+   "untranslated": 0,
+   "example": "Vëllai im punon në një spital pranë lumit.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "am": {
+  "m2m": {
+   "score": 0.413,
+   "back_m2m": 0.396,
+   "back_madlad": 0.429,
+   "untranslated": 0,
+   "example": "የእኔ ጓደኛን በይፋ ባሕር ላይ አንድ ሆስፒታል ውስጥ ይሰራል.",
+   "own_back": "My friend works in a hospital on the sea."
+  },
+  "madlad": {
+   "score": 0.648,
+   "back_m2m": 0.511,
+   "back_madlad": 0.786,
+   "untranslated": 0,
+   "example": "ወንድሜ በወንዙ ዳር በሚገኘው ሆስፒታል ውስጥ ይሠራል።",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "ar": {
+  "m2m": {
+   "score": 0.761,
+   "back_m2m": 0.785,
+   "back_madlad": 0.736,
+   "untranslated": 0,
+   "example": "أمي تعمل في مستشفى بالقرب من النهر.",
+   "own_back": "My mother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.822,
+   "back_m2m": 0.808,
+   "back_madlad": 0.837,
+   "untranslated": 0,
+   "example": "أخي يعمل في مستشفى بالقرب من النهر",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "hy": {
+  "m2m": {
+   "score": 0.527,
+   "back_m2m": 0.502,
+   "back_madlad": 0.553,
+   "untranslated": 1,
+   "example": "Իմ երեխա աշխատում է մի բժշկության վրա, որը գնում է թռչունի մոտ:",
+   "own_back": "My son is working on a medicine that goes close to flying."
+  },
+  "madlad": {
+   "score": 0.736,
+   "back_m2m": 0.647,
+   "back_madlad": 0.825,
+   "untranslated": 0,
+   "example": "Իմ եղբայրը գետի մոտ գտնվող հիվանդանոցում է աշխատում։",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ast": {
+  "m2m": {
+   "score": 0.664,
+   "back_m2m": 0.661,
+   "back_madlad": 0.667,
+   "untranslated": 0,
+   "example": "El mio hermanu trabaya nun hospital cerca del ríu.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "az": {
+  "m2m": {
+   "score": 0.623,
+   "back_m2m": 0.595,
+   "back_madlad": 0.65,
+   "untranslated": 0,
+   "example": "Qardaşım axırıncadan bir xəstəxanada çalışır.",
+   "own_back": "My brother worked in a hospital."
+  },
+  "madlad": {
+   "score": 0.678,
+   "back_m2m": 0.593,
+   "back_madlad": 0.764,
+   "untranslated": 0,
+   "example": "Qardaşım çayın yaxınlığındakı xəstəxanada işləyir.",
+   "own_back": "My brother works in a hospital near the tea."
+  }
+ },
+ "ba": {
+  "m2m": {
+   "score": 0.247,
+   "back_m2m": 0.245,
+   "back_madlad": 0.248,
+   "untranslated": 0,
+   "example": "Бәйғәмбәребеҙ, минең ата-бабаларым, бер госпиталь бар.",
+   "own_back": "My parents were in a hospital."
+  },
+  "madlad": {
+   "score": 0.246,
+   "back_m2m": 0.215,
+   "back_madlad": 0.276,
+   "untranslated": 0,
+   "example": "Беренсе донъя һуғышы йылдарында госпитальда хеҙмәт итә.",
+   "own_back": "Bernstein was admitted to a hospital in Berlin."
+  }
+ },
+ "be": {
+  "m2m": {
+   "score": 0.665,
+   "back_m2m": 0.618,
+   "back_madlad": 0.713,
+   "untranslated": 0,
+   "example": "Мой брат працуе ў больніцы каля ракі.",
+   "own_back": "My brother works in a hospital near the city of Rakhine."
+  },
+  "madlad": {
+   "score": 0.717,
+   "back_m2m": 0.643,
+   "back_madlad": 0.792,
+   "untranslated": 0,
+   "example": "Мой брат працуе ў шпіталі каля ракі.",
+   "own_back": "My brother works in a cancer hospital."
+  }
+ },
+ "bn": {
+  "m2m": {
+   "score": 0.815,
+   "back_m2m": 0.81,
+   "back_madlad": 0.82,
+   "untranslated": 0,
+   "example": "আমার ভাই নদীর কাছাকাছি একটি হাসপাতালে কাজ করে।",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.84,
+   "back_m2m": 0.842,
+   "back_madlad": 0.838,
+   "untranslated": 0,
+   "example": "আমার ভাই নদীর কাছে একটি হাসপাতালে কাজ করে।",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "bs": {
+  "m2m": {
+   "score": 0.865,
+   "back_m2m": 0.863,
+   "back_madlad": 0.867,
+   "untranslated": 0,
+   "example": "Moj brat radi u bolnici blizu rijeke.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.896,
+   "back_m2m": 0.886,
+   "back_madlad": 0.905,
+   "untranslated": 0,
+   "example": "Moj brat radi u bolnici blizu rijeke.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "br": {
+  "m2m": {
+   "score": 0.142,
+   "back_m2m": 0.125,
+   "back_madlad": 0.159,
+   "untranslated": 0,
+   "example": "D'ar c'hentañ a viz Kerzu 2012 e oa bet un den o lammat gant un harz-lamm eus an 32vet estaj.",
+   "own_back": "I’ve seen a person I’ve never seen before."
+  },
+  "madlad": {
+   "score": 0.384,
+   "back_m2m": 0.203,
+   "back_madlad": 0.565,
+   "untranslated": 0,
+   "example": "Ma breur a labour en un ospital e-kichen ar stêr.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "bg": {
+  "m2m": {
+   "score": 0.828,
+   "back_m2m": 0.802,
+   "back_madlad": 0.855,
+   "untranslated": 0,
+   "example": "Моят брат работи в болница близо до реката.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.893,
+   "back_m2m": 0.884,
+   "back_madlad": 0.902,
+   "untranslated": 0,
+   "example": "Брат ми работи в болница близо до реката.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "my": {
+  "m2m": {
+   "score": 0.349,
+   "back_m2m": 0.351,
+   "back_madlad": 0.346,
+   "untranslated": 0,
+   "example": "ကျွန်တော်တို့ရဲ့အိမ်ခြံနက်ဘ်ဆိုက်အောက်မှာတစ်ဦးရိုးရှင်းလေ့ကျင့်ခန်းအတွက်အလုပ်လုပ်ပါတယ်.",
+   "own_back": "Our home site works in a simple tutorial below."
+  },
+  "madlad": {
+   "score": 0.599,
+   "back_m2m": 0.422,
+   "back_madlad": 0.776,
+   "untranslated": 1,
+   "example": "ကျွန်ုပ်အစ်ကိုသည် မြစ်ကမ်းနားရှိ ဆေးရုံတွင် အလုပ်လုပ်သည်။",
+   "own_back": "My brother works in a riverside hospital."
+  }
+ },
+ "ca": {
+  "m2m": {
+   "score": 0.853,
+   "back_m2m": 0.839,
+   "back_madlad": 0.867,
+   "untranslated": 0,
+   "example": "El meu germà treballa en un hospital prop del riu.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.86,
+   "back_m2m": 0.844,
+   "back_madlad": 0.877,
+   "untranslated": 0,
+   "example": "El meu germà treballa en un hospital prop del riu.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ceb": {
+  "m2m": {
+   "score": 0.374,
+   "back_m2m": 0.316,
+   "back_madlad": 0.432,
+   "untranslated": 0,
+   "example": "Ang akong babaye nagtrabaho sa usa ka ospital malapit sa dagat.",
+   "own_back": "My father worked in a US hospital near the river."
+  },
+  "madlad": {
+   "score": 0.229,
+   "back_m2m": 0.213,
+   "back_madlad": 0.245,
+   "untranslated": 0,
+   "example": "Sa amihang-sidlakan, dagat ang pinakaduol sa Hospital Hill.",
+   "own_back": "He was admitted to hospital at Hill Hill Hospital."
+  }
+ },
+ "zh": {
+  "m2m": {
+   "score": 0.824,
+   "back_m2m": 0.8,
+   "back_madlad": 0.848,
+   "untranslated": 0,
+   "example": "我的哥哥在河边的一家医院工作。",
+   "own_back": "My brother worked in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.833,
+   "back_m2m": 0.816,
+   "back_madlad": 0.851,
+   "untranslated": 0,
+   "example": "我兄弟在河边的一家医院工作",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "hr": {
+  "m2m": {
+   "score": 0.872,
+   "back_m2m": 0.847,
+   "back_madlad": 0.896,
+   "untranslated": 0,
+   "example": "Moj brat radi u bolnici blizu rijeke.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.88,
+   "back_m2m": 0.862,
+   "back_madlad": 0.897,
+   "untranslated": 0,
+   "example": "Moj brat radi u bolnici blizu rijeke.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "cs": {
+  "m2m": {
+   "score": 0.874,
+   "back_m2m": 0.851,
+   "back_madlad": 0.897,
+   "untranslated": 0,
+   "example": "Můj bratr pracuje v nemocnici u řeky.",
+   "own_back": "My brother works in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.89,
+   "back_m2m": 0.869,
+   "back_madlad": 0.912,
+   "untranslated": 0,
+   "example": "Můj bratr pracuje v nemocnici u řeky.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "da": {
+  "m2m": {
+   "score": 0.857,
+   "back_m2m": 0.853,
+   "back_madlad": 0.862,
+   "untranslated": 0,
+   "example": "Min bror arbejder på et hospital i nærheden af floden.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.916,
+   "back_m2m": 0.908,
+   "back_madlad": 0.924,
+   "untranslated": 0,
+   "example": "Min bror arbejder på et hospital nær floden.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "nl": {
+  "m2m": {
+   "score": 0.881,
+   "back_m2m": 0.879,
+   "back_madlad": 0.883,
+   "untranslated": 0,
+   "example": "Mijn broer werkt in een ziekenhuis bij de rivier.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.899,
+   "back_m2m": 0.908,
+   "back_madlad": 0.89,
+   "untranslated": 0,
+   "example": "Mijn broer werkt in een ziekenhuis bij de rivier.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "et": {
+  "m2m": {
+   "score": 0.841,
+   "back_m2m": 0.814,
+   "back_madlad": 0.868,
+   "untranslated": 0,
+   "example": "Minu vend töötab haiglas jõe lähedal.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.877,
+   "back_m2m": 0.869,
+   "back_madlad": 0.885,
+   "untranslated": 0,
+   "example": "Mu vend töötab haiglas jõe ääres.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "fi": {
+  "m2m": {
+   "score": 0.847,
+   "back_m2m": 0.827,
+   "back_madlad": 0.867,
+   "untranslated": 0,
+   "example": "Veljeni työskentelee sairaalassa joen lähellä.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.841,
+   "back_m2m": 0.816,
+   "back_madlad": 0.866,
+   "untranslated": 0,
+   "example": "Veljeni työskentelee sairaalassa joen lähellä.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "fr": {
+  "m2m": {
+   "score": 0.864,
+   "back_m2m": 0.857,
+   "back_madlad": 0.871,
+   "untranslated": 0,
+   "example": "Mon frère travaille dans un hôpital près du fleuve.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.908,
+   "back_m2m": 0.896,
+   "back_madlad": 0.92,
+   "untranslated": 0,
+   "example": "Mon frère travaille dans un hôpital près de la rivière.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ff": {
+  "m2m": {
+   "score": 0.096,
+   "back_m2m": 0.066,
+   "back_madlad": 0.125,
+   "untranslated": 1,
+   "example": "So Mo Di Mi Do Fr Sa So",
+   "own_back": "February 2019"
+  },
+  "madlad": {
+   "score": 0.338,
+   "back_m2m": 0.253,
+   "back_madlad": 0.422,
+   "untranslated": 2,
+   "example": "Waɗooɗo min huwirata haa laanawal ko woni kombi maayo.",
+   "own_back": "We used to sail on a boat near the sea."
+  }
+ },
+ "gl": {
+  "m2m": {
+   "score": 0.855,
+   "back_m2m": 0.836,
+   "back_madlad": 0.874,
+   "untranslated": 0,
+   "example": "O meu irmán traballa nun hospital preto do río.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.88,
+   "back_m2m": 0.842,
+   "back_madlad": 0.918,
+   "untranslated": 0,
+   "example": "O meu irmán traballa nun hospital preto do río.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "lg": {
+  "m2m": {
+   "score": 0.134,
+   "back_m2m": 0.124,
+   "back_madlad": 0.144,
+   "untranslated": 1,
+   "example": "Ebibala ebibala ebibali ebibala ebebala ebibala.",
+   "own_back": "Colored coloured coloured coloured coloured colours."
+  },
+  "madlad": {
+   "score": 0.314,
+   "back_m2m": 0.188,
+   "back_madlad": 0.44,
+   "untranslated": 0,
+   "example": "Omulongo wange akolera mu ddwaaliro ery'e Nakawa.",
+   "own_back": "My brother works at Nakawa Hospital."
+  }
+ },
+ "ka": {
+  "m2m": {
+   "score": 0.589,
+   "back_m2m": 0.586,
+   "back_madlad": 0.593,
+   "untranslated": 1,
+   "example": "ჩემი მეგობარი მუშაობს სასტუმროში რკინის ახლოს.",
+   "own_back": "My friend works in a hotel near the steel."
+  },
+  "madlad": {
+   "score": 0.442,
+   "back_m2m": 0.127,
+   "back_madlad": 0.757,
+   "untranslated": 0,
+   "example": "ბპარ მთ პაბჲრთ გ ბჲლნთუა ოპთ პვკარა.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "de": {
+  "m2m": {
+   "score": 0.865,
+   "back_m2m": 0.842,
+   "back_madlad": 0.889,
+   "untranslated": 0,
+   "example": "Mein Bruder arbeitet in einem Krankenhaus neben dem Fluss.",
+   "own_back": "My brother works in a hospital next to the river."
+  },
+  "madlad": {
+   "score": 0.904,
+   "back_m2m": 0.896,
+   "back_madlad": 0.912,
+   "untranslated": 0,
+   "example": "Mein Bruder arbeitet in einem Krankenhaus in der Nähe des Flusses.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "el": {
+  "m2m": {
+   "score": 0.837,
+   "back_m2m": 0.817,
+   "back_madlad": 0.858,
+   "untranslated": 0,
+   "example": "Ο αδελφός μου εργάζεται σε ένα νοσοκομείο κοντά στο ποτάμι.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.887,
+   "back_m2m": 0.867,
+   "back_madlad": 0.907,
+   "untranslated": 0,
+   "example": "Ο αδερφός μου δουλεύει σε ένα νοσοκομείο κοντά στο ποτάμι.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "gu": {
+  "m2m": {
+   "score": 0.324,
+   "back_m2m": 0.236,
+   "back_madlad": 0.412,
+   "untranslated": 2,
+   "example": "બ્રિટિશ યુનિવર્સિટીના એક વિદ્યાર્થીનું નામ ‘River’ છે.",
+   "own_back": "Everything else is “River”."
+  },
+  "madlad": {
+   "score": 0.5,
+   "back_m2m": 0.156,
+   "back_madlad": 0.844,
+   "untranslated": 0,
+   "example": "મારો ભાઈ નદી કિનારે આવેલી હોસ્પિટલમાં કામ કરે છે.",
+   "own_back": "My brother works in a riverside hospital."
+  }
+ },
+ "ht": {
+  "m2m": {
+   "score": 0.758,
+   "back_m2m": 0.753,
+   "back_madlad": 0.763,
+   "untranslated": 0,
+   "example": "Fèy mwen ap travay nan yon hospitalis ki tou pre rivi a.",
+   "own_back": "My father is working in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.817,
+   "back_m2m": 0.807,
+   "back_madlad": 0.827,
+   "untranslated": 0,
+   "example": "Frè m' travay nan yon lopital tou pre rivyè a.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ha": {
+  "m2m": {
+   "score": 0.512,
+   "back_m2m": 0.497,
+   "back_madlad": 0.526,
+   "untranslated": 1,
+   "example": "My brother yana aiki a cikin magungunan gine-gine kusa da jirgin kasa.",
+   "own_back": "My brother works in buildings near the train."
+  },
+  "madlad": {
+   "score": 0.521,
+   "back_m2m": 0.437,
+   "back_madlad": 0.605,
+   "untranslated": 0,
+   "example": "Wani ɗan'uwana yana aiki a asibitin da ke kusa da kogin.",
+   "own_back": "One of my brothers works in a hospital near the river."
+  }
+ },
+ "he": {
+  "m2m": {
+   "score": 0.864,
+   "back_m2m": 0.859,
+   "back_madlad": 0.87,
+   "untranslated": 0,
+   "example": "אח שלי עובד בבית חולים ליד הנהר.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.86,
+   "back_m2m": 0.849,
+   "back_madlad": 0.87,
+   "untranslated": 0,
+   "example": "אחי עובד בבית חולים ליד הנהר.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "hi": {
+  "m2m": {
+   "score": 0.816,
+   "back_m2m": 0.792,
+   "back_madlad": 0.84,
+   "untranslated": 0,
+   "example": "मेरे भाई नदी के पास एक अस्पताल में काम करते हैं।",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.859,
+   "back_m2m": 0.838,
+   "back_madlad": 0.88,
+   "untranslated": 0,
+   "example": "मेरा भाई नदी के पास एक अस्पताल में काम करता है।",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "hu": {
+  "m2m": {
+   "score": 0.836,
+   "back_m2m": 0.812,
+   "back_madlad": 0.86,
+   "untranslated": 0,
+   "example": "A testvérem egy kórházban dolgozik a folyó közelében.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.85,
+   "back_m2m": 0.832,
+   "back_madlad": 0.867,
+   "untranslated": 0,
+   "example": "A bátyám a folyó melletti kórházban dolgozik.",
+   "own_back": "My brother works in the hospital by the river."
+  }
+ },
+ "is": {
+  "m2m": {
+   "score": 0.851,
+   "back_m2m": 0.85,
+   "back_madlad": 0.853,
+   "untranslated": 0,
+   "example": "Bróðir minn vinnur í sjúkrahúsi við ströndina.",
+   "own_back": "My brother works in a hospital on the beach."
+  },
+  "madlad": {
+   "score": 0.89,
+   "back_m2m": 0.866,
+   "back_madlad": 0.913,
+   "untranslated": 0,
+   "example": "Bróðir minn vinnur á sjúkrahúsi nálægt ánni.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ig": {
+  "m2m": {
+   "score": 0.489,
+   "back_m2m": 0.481,
+   "back_madlad": 0.498,
+   "untranslated": 0,
+   "example": "My brother na-arụ ọrụ na a ụlọ ọgwụ dị n'okpuru okpomọkụ.",
+   "own_back": "My brother is working in a hospital under temperature."
+  },
+  "madlad": {
+   "score": 0.599,
+   "back_m2m": 0.515,
+   "back_madlad": 0.683,
+   "untranslated": 1,
+   "example": "Nwanne m nwoke na-arụ ọrụ n'ụlọ ọgwụ dị nso na osimiri.",
+   "own_back": "My brother works in a hospital near the sea."
+  }
+ },
+ "ilo": {
+  "m2m": {
+   "score": 0.318,
+   "back_m2m": 0.314,
+   "back_madlad": 0.322,
+   "untranslated": 1,
+   "example": "Nagtrabahoak iti ospital iti asideg ti river.",
+   "own_back": "I went to the hospital along the river."
+  },
+  "madlad": {
+   "score": 0.417,
+   "back_m2m": 0.345,
+   "back_madlad": 0.49,
+   "untranslated": 1,
+   "example": "Ti kakaduak a lalaki agserserbi iti ospital nga adda iti igid ti riwriw.",
+   "own_back": "The man was admitted to the hospital with a severe head injury."
+  }
+ },
+ "id": {
+  "m2m": {
+   "score": 0.859,
+   "back_m2m": 0.894,
+   "back_madlad": 0.823,
+   "untranslated": 0,
+   "example": "Dia bekerja di sebuah rumah sakit dekat sungai.",
+   "own_back": "He worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.869,
+   "back_m2m": 0.892,
+   "back_madlad": 0.846,
+   "untranslated": 0,
+   "example": "Saudaraku bekerja di rumah sakit dekat sungai.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ga": {
+  "m2m": {
+   "score": 0.149,
+   "back_m2m": 0.126,
+   "back_madlad": 0.172,
+   "untranslated": 0,
+   "example": "13) Cumann Uaimheadóireachta na hÉireann (cuid de Chumann Tarrtháil Uaimhe na hÉireann).",
+   "own_back": "You can drink your own beer!"
+  },
+  "madlad": {
+   "score": 0.544,
+   "back_m2m": 0.177,
+   "back_madlad": 0.912,
+   "untranslated": 0,
+   "example": "Oibríonn mo dheartháir in ospidéal gar don abhainn.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "it": {
+  "m2m": {
+   "score": 0.875,
+   "back_m2m": 0.851,
+   "back_madlad": 0.9,
+   "untranslated": 0,
+   "example": "Il mio fratello lavora in un ospedale vicino al fiume.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.887,
+   "back_m2m": 0.859,
+   "back_madlad": 0.915,
+   "untranslated": 0,
+   "example": "Mio fratello lavora in un ospedale vicino al fiume.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ja": {
+  "m2m": {
+   "score": 0.78,
+   "back_m2m": 0.746,
+   "back_madlad": 0.814,
+   "untranslated": 0,
+   "example": "兄は川の近くの病院で働いています。",
+   "own_back": "He works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.78,
+   "back_m2m": 0.711,
+   "back_madlad": 0.849,
+   "untranslated": 0,
+   "example": "兄は川の近くの病院で働いている。",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "jv": {
+  "m2m": {
+   "score": 0.623,
+   "back_m2m": 0.581,
+   "back_madlad": 0.665,
+   "untranslated": 1,
+   "example": "Kakakku kerja ing rumah sakit ing dekat sungai.",
+   "own_back": "My sister worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.415,
+   "back_m2m": 0.365,
+   "back_madlad": 0.466,
+   "untranslated": 1,
+   "example": "Bapakku kerja ing rumah sakit ing pinggir kali.",
+   "own_back": "My father worked in a hospital on the banks of the river."
+  }
+ },
+ "kn": {
+  "m2m": {
+   "score": 0.306,
+   "back_m2m": 0.302,
+   "back_madlad": 0.309,
+   "untranslated": 3,
+   "example": "ಕಲಬುರಗಿ ಸ 11:ಬರುವ ವರ್ಷದ ಅಕ್ಟೋಬರ್ 2 ರೊಳಗೆ ದೇಶವನ್ನು ಬಯಲು ಶೌಚ ಮುಕ್ತ ರಾಷ್ಟ್ರವನ್ನಾಗಿ ಘೋಷಿಸುವ ಉದ್ದೇಶವನ್ನು ಕೇಂದ್ರ ಸರಕಾರ ಹೊಂದಿದೆ ಎಂದು ಕೇಂದ್ರ ಕುಡಿಯುವ ನೀರು ಮತ್ತು ನೈರ್ಮಲ್ಯ ಖಾತೆ ಸಚಿವ ರಮೇಶ ಜಿಗಜಿಣಗಿ ಹೇಳಿದರು.",
+   "own_back": "In this case, it is necessary to make sure that you have the right to do so, and that you have the power to do so, because of the fact that you have the ability to do so...."
+  },
+  "madlad": {
+   "score": 0.481,
+   "back_m2m": 0.14,
+   "back_madlad": 0.822,
+   "untranslated": 0,
+   "example": "ನನ್ನ ಸಹೋದರ ನದಿಗೆ ಸಮೀಪದ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "kk": {
+  "m2m": {
+   "score": 0.234,
+   "back_m2m": 0.21,
+   "back_madlad": 0.258,
+   "untranslated": 0,
+   "example": "Әкімшілік департаменті Өлшемдер арасында «Бизнес-инкубатор» бағдарламасы бар.",
+   "own_back": "In the middle of the city, there is a “business incubator”."
+  },
+  "madlad": {
+   "score": 0.457,
+   "back_m2m": 0.191,
+   "back_madlad": 0.722,
+   "untranslated": 0,
+   "example": "Әкем өзен жағалауындағы ауруханада жұмыс істейді.",
+   "own_back": "My father worked in a riverside hospital."
+  }
+ },
+ "km": {
+  "m2m": {
+   "score": 0.561,
+   "back_m2m": 0.535,
+   "back_madlad": 0.586,
+   "untranslated": 0,
+   "example": "ក្មេងប្រុសរបស់ខ្ញុំធ្វើការនៅក្នុងមន្ទីរពិសោធន៍នៅតំបន់ខាងលិច។",
+   "own_back": "My boyfriend works in a lab in the western region."
+  },
+  "madlad": {
+   "score": 0.713,
+   "back_m2m": 0.602,
+   "back_madlad": 0.823,
+   "untranslated": 0,
+   "example": "បងប្រុស​របស់​ខ្ញុំ​ធ្វើការ​នៅ​មន្ទីរពេទ្យ​ក្បែរ​ទន្លេ។",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ko": {
+  "m2m": {
+   "score": 0.837,
+   "back_m2m": 0.802,
+   "back_madlad": 0.872,
+   "untranslated": 0,
+   "example": "내 동생은 강 근처의 병원에서 일한다.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.794,
+   "back_m2m": 0.77,
+   "back_madlad": 0.817,
+   "untranslated": 0,
+   "example": "내 동생은 강가에 있는 병원에서 일해요",
+   "own_back": "My brother works in a riverside hospital."
+  }
+ },
+ "lo": {
+  "m2m": {
+   "score": 0.369,
+   "back_m2m": 0.352,
+   "back_madlad": 0.386,
+   "untranslated": 0,
+   "example": "ຜູ້ຊາຍຂອງຂ້າພະເຈົ້າເຮັດວຽກໃນໂຮງແຮມທີ່ຢູ່ໃກ້ກັບນ້ໍາ.",
+   "own_back": "My husband worked at a hotel near the water."
+  },
+  "madlad": {
+   "score": 0.64,
+   "back_m2m": 0.554,
+   "back_madlad": 0.726,
+   "untranslated": 0,
+   "example": "ນ້ອງຊາຍຂອງຂ້ອຍເຮັດວຽກຢູ່ໂຮງໝໍໃກ້ໆແມ່ນໍ້າ.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "lv": {
+  "m2m": {
+   "score": 0.864,
+   "back_m2m": 0.86,
+   "back_madlad": 0.867,
+   "untranslated": 0,
+   "example": "Mans brālis strādā slimnīcā pie upes.",
+   "own_back": "My brother works in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.9,
+   "back_m2m": 0.884,
+   "back_madlad": 0.916,
+   "untranslated": 0,
+   "example": "Mans brālis strādā slimnīcā pie upes.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "ln": {
+  "m2m": {
+   "score": 0.074,
+   "back_m2m": 0.071,
+   "back_madlad": 0.078,
+   "untranslated": 0,
+   "example": "Na na na na na na ndako na ndako ya mayi.",
+   "own_back": "I have a lot to do with you."
+  },
+  "madlad": {
+   "score": 0.86,
+   "back_m2m": 0.841,
+   "back_madlad": 0.879,
+   "untranslated": 6,
+   "example": "Mon frère travaille dans un hôpital près du fleuve.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "lt": {
+  "m2m": {
+   "score": 0.876,
+   "back_m2m": 0.857,
+   "back_madlad": 0.895,
+   "untranslated": 0,
+   "example": "Mano brolis dirba ligoninėje netoli upės.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.893,
+   "back_m2m": 0.87,
+   "back_madlad": 0.915,
+   "untranslated": 0,
+   "example": "Mano brolis dirba ligoninėje prie upės.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "lb": {
+  "m2m": {
+   "score": 0.597,
+   "back_m2m": 0.607,
+   "back_madlad": 0.587,
+   "untranslated": 0,
+   "example": "De Brudder arbeit an engem Krankenhaus bei de Fluss.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.334,
+   "back_m2m": 0.289,
+   "back_madlad": 0.379,
+   "untranslated": 0,
+   "example": "D'Haaptuertschaft ass Hospitalet de Llobregat.",
+   "own_back": "Hospitalet de Llobregat."
+  }
+ },
+ "mk": {
+  "m2m": {
+   "score": 0.827,
+   "back_m2m": 0.81,
+   "back_madlad": 0.843,
+   "untranslated": 0,
+   "example": "Мојот брат работи во болница во близина на реката.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.859,
+   "back_m2m": 0.852,
+   "back_madlad": 0.865,
+   "untranslated": 0,
+   "example": "Брат ми работи во болница близу реката.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "mg": {
+  "m2m": {
+   "score": 0.675,
+   "back_m2m": 0.652,
+   "back_madlad": 0.698,
+   "untranslated": 0,
+   "example": "Ny raiko dia miasa ao amin'ny hopitaly akaikin'ny renirano.",
+   "own_back": "My father works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.798,
+   "back_m2m": 0.775,
+   "back_madlad": 0.821,
+   "untranslated": 0,
+   "example": "Miasa ao amin'ny hopitaly akaikin'ny renirano ny rahalahiko.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ms": {
+  "m2m": {
+   "score": 0.806,
+   "back_m2m": 0.815,
+   "back_madlad": 0.798,
+   "untranslated": 0,
+   "example": "Beliau bekerja di sebuah hospital berhampiran sungai.",
+   "own_back": "He worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.844,
+   "back_m2m": 0.876,
+   "back_madlad": 0.812,
+   "untranslated": 0,
+   "example": "Abang saya bekerja di hospital dekat sungai.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ml": {
+  "m2m": {
+   "score": 0.698,
+   "back_m2m": 0.7,
+   "back_madlad": 0.695,
+   "untranslated": 0,
+   "example": "എന്റെ സഹോദരൻ നദിയുടെ അടുത്തുള്ള ഒരു ആശുപത്രിയിൽ ജോലി ചെയ്യുന്നു.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.767,
+   "back_m2m": 0.757,
+   "back_madlad": 0.777,
+   "untranslated": 0,
+   "example": "എന്‍റെ സഹോദരന്‍ നദിക്ക് അടുത്തുള്ള ഒരു ആശുപത്രിയില്‍ ജോലി ചെയ്യുന്നുണ്ട്.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "mr": {
+  "m2m": {
+   "score": 0.729,
+   "back_m2m": 0.715,
+   "back_madlad": 0.742,
+   "untranslated": 0,
+   "example": "माझा भाऊ नदीच्या जवळ एका रुग्णालयात काम करतो.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.749,
+   "back_m2m": 0.658,
+   "back_madlad": 0.84,
+   "untranslated": 0,
+   "example": "माझा भाऊ नदीजवळच्या एका रुग्णालयात काम करतो.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "mn": {
+  "m2m": {
+   "score": 0.464,
+   "back_m2m": 0.464,
+   "back_madlad": 0.465,
+   "untranslated": 0,
+   "example": "Миний оюутны бааз нь болзол дээр ажилладаг.",
+   "own_back": "My student base is working on a meeting."
+  },
+  "madlad": {
+   "score": 0.666,
+   "back_m2m": 0.534,
+   "back_madlad": 0.797,
+   "untranslated": 0,
+   "example": "Миний ах нуурын ойролцоох эмнэлэгт ажилладаг.",
+   "own_back": "My brother works in a hospital near the lake."
+  }
+ },
+ "ne": {
+  "m2m": {
+   "score": 0.207,
+   "back_m2m": 0.226,
+   "back_madlad": 0.189,
+   "untranslated": 0,
+   "example": "उनी आफ्नो पुस्ताका कमै मात्र भर्सटायल खेलाडीमध्ये एक हुन् ।",
+   "own_back": "One of the most famous workshops was held in the Hall of Fame."
+  },
+  "madlad": {
+   "score": 0.613,
+   "back_m2m": 0.369,
+   "back_madlad": 0.857,
+   "untranslated": 0,
+   "example": "मेरो भाइ नदी नजिकैको अस्पतालमा काम गर्छ।",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ns": {
+  "m2m": {
+   "score": 0.18,
+   "back_m2m": 0.175,
+   "back_madlad": 0.185,
+   "untranslated": 1,
+   "example": "Tshedimošo ya Mohlakanelwa ke mohuta wo o hwetšwago mabaka a river.",
+   "own_back": "Shelving in mountains and rivers."
+  },
+  "madlad": {
+   "score": 0.391,
+   "back_m2m": 0.232,
+   "back_madlad": 0.551,
+   "untranslated": 1,
+   "example": "Mmopi wa ka o šoma sepetlele sa mošola.",
+   "own_back": "My employer works in a school hospital."
+  }
+ },
+ "no": {
+  "m2m": {
+   "score": 0.88,
+   "back_m2m": 0.875,
+   "back_madlad": 0.884,
+   "untranslated": 0,
+   "example": "Min bror jobber på et sykehus nær elven.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.897,
+   "back_m2m": 0.901,
+   "back_madlad": 0.894,
+   "untranslated": 0,
+   "example": "Broren min jobber på et sykehus i nærheten av elven.",
+   "own_back": "My brother works at a hospital near the river."
+  }
+ },
+ "oc": {
+  "m2m": {
+   "score": 0.703,
+   "back_m2m": 0.708,
+   "back_madlad": 0.697,
+   "untranslated": 0,
+   "example": "Mon frère trabalha dins un hospital a costat del riu.",
+   "own_back": "My brother works in a hospital next to the river."
+  },
+  "madlad": {
+   "score": 0.719,
+   "back_m2m": 0.645,
+   "back_madlad": 0.792,
+   "untranslated": 0,
+   "example": "Mon fraire trabalha dens un espital près deu riu.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "or": {
+  "m2m": {
+   "score": 0.172,
+   "back_m2m": 0.166,
+   "back_madlad": 0.178,
+   "untranslated": 0,
+   "example": "କେଉଁ ଲୋକମାନେ ଅଦା ଖାଇବା କଥା ନୁହେଁ Don’t Use Ginger If You Have Any of These Conditions",
+   "own_back": "Do you know if you don’t use ginger if you have any of these conditions"
+  },
+  "madlad": {
+   "score": 0.522,
+   "back_m2m": 0.203,
+   "back_madlad": 0.842,
+   "untranslated": 0,
+   "example": "ମୋର ଭାଇ ନଦୀ କୂଳରେ ଥିବା ଏକ ଡାକ୍ତରଖାନାରେ କାମ କରନ୍ତି ।",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "ps": {
+  "m2m": {
+   "score": 0.603,
+   "back_m2m": 0.587,
+   "back_madlad": 0.618,
+   "untranslated": 0,
+   "example": "زما برادرم په رودخانه کې د ناروغۍ کې کار کوي.",
+   "own_back": "My brother works in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.794,
+   "back_m2m": 0.705,
+   "back_madlad": 0.882,
+   "untranslated": 0,
+   "example": "زما ورور د سیند سره نږدې په یوه روغتون کې کار کوي.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "fa": {
+  "m2m": {
+   "score": 0.832,
+   "back_m2m": 0.809,
+   "back_madlad": 0.856,
+   "untranslated": 0,
+   "example": "برادر من در یک بیمارستان نزدیک به رودخانه کار می کند.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.765,
+   "back_m2m": 0.702,
+   "back_madlad": 0.828,
+   "untranslated": 0,
+   "example": "برادرم تو يه بيمارستان نزديک رودخانه کار ميکنه",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "pl": {
+  "m2m": {
+   "score": 0.796,
+   "back_m2m": 0.766,
+   "back_madlad": 0.825,
+   "untranslated": 0,
+   "example": "Mój brat pracuje w szpitalu przy rzece.",
+   "own_back": "My brother works in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.864,
+   "back_m2m": 0.812,
+   "back_madlad": 0.917,
+   "untranslated": 0,
+   "example": "Mój brat pracuje w szpitalu niedaleko rzeki.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "pt": {
+  "m2m": {
+   "score": 0.855,
+   "back_m2m": 0.823,
+   "back_madlad": 0.886,
+   "untranslated": 0,
+   "example": "Meu irmão trabalha em um hospital perto do rio.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.887,
+   "back_m2m": 0.862,
+   "back_madlad": 0.912,
+   "untranslated": 0,
+   "example": "Meu irmão trabalha em um hospital perto do rio.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "pa": {
+  "m2m": {
+   "score": 0.45,
+   "back_m2m": 0.45,
+   "back_madlad": 0.449,
+   "untranslated": 1,
+   "example": "ਮੇਰੇ ਬ੍ਰਾਊਜ਼ਰ ਇੱਕ ਹਾਰਡਵੇਅਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ, ਜੋ ਕਿ ਰੇਲ ਗੱਡੀ ਦੇ ਆਲੇ-ਦੁਆਲੇ.",
+   "own_back": "My browser works in a hardware that runs around the train."
+  },
+  "madlad": {
+   "score": 0.746,
+   "back_m2m": 0.66,
+   "back_madlad": 0.832,
+   "untranslated": 0,
+   "example": "ਮੇਰਾ ਭਰਾ ਨਦੀ ਦੇ ਨੇੜੇ ਇੱਕ ਹਸਪਤਾਲ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ।",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ro": {
+  "m2m": {
+   "score": 0.846,
+   "back_m2m": 0.833,
+   "back_madlad": 0.86,
+   "untranslated": 0,
+   "example": "Fratele meu lucrează într-un spital lângă râu.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.873,
+   "back_m2m": 0.85,
+   "back_madlad": 0.896,
+   "untranslated": 0,
+   "example": "Fratele meu lucrează într-un spital de lângă râu.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "ru": {
+  "m2m": {
+   "score": 0.844,
+   "back_m2m": 0.83,
+   "back_madlad": 0.859,
+   "untranslated": 0,
+   "example": "Мой брат работает в больнице возле реки.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.861,
+   "back_m2m": 0.83,
+   "back_madlad": 0.893,
+   "untranslated": 0,
+   "example": "Мой брат работает в больнице рядом с рекой.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "gd": {
+  "m2m": {
+   "score": 0.262,
+   "back_m2m": 0.262,
+   "back_madlad": 0.261,
+   "untranslated": 0,
+   "example": "A sireadh an hospital ann an rìsta.",
+   "own_back": "He was taken to Anne’s hospital."
+  },
+  "madlad": {
+   "score": 0.535,
+   "back_m2m": 0.223,
+   "back_madlad": 0.847,
+   "untranslated": 1,
+   "example": "Tha mo bhràthair ag obair ann an ospadal faisg air an abhainn.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "sr": {
+  "m2m": {
+   "score": 0.877,
+   "back_m2m": 0.868,
+   "back_madlad": 0.887,
+   "untranslated": 0,
+   "example": "Мој брат ради у болници близу реке.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.863,
+   "back_m2m": 0.863,
+   "back_madlad": 0.864,
+   "untranslated": 0,
+   "example": "Мој брат ради у болници близу реке.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "sd": {
+  "m2m": {
+   "score": 0.523,
+   "back_m2m": 0.439,
+   "back_madlad": 0.607,
+   "untranslated": 0,
+   "example": "منھنجي ڀاءُ نهار جي ويڙھيءَ ۾ هڪ بیمارستان ۾ ڪم ڪري ٿو.",
+   "own_back": "My brother is in the hospital."
+  },
+  "madlad": {
+   "score": 0.573,
+   "back_m2m": 0.374,
+   "back_madlad": 0.772,
+   "untranslated": 0,
+   "example": "منھنجو ڀاءُ درياءَ جي ڀرسان ھڪ اسپتال ۾ ڪم ڪري ٿو.",
+   "own_back": "My brother works in a hospital by the sea."
+  }
+ },
+ "si": {
+  "m2m": {
+   "score": 0.743,
+   "back_m2m": 0.725,
+   "back_madlad": 0.761,
+   "untranslated": 0,
+   "example": "මගේ සහෝදරයා ගඟ අසල රෝහලක වැඩ කරනවා.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.808,
+   "back_m2m": 0.764,
+   "back_madlad": 0.853,
+   "untranslated": 0,
+   "example": "මගේ සහෝදරයා වැඩ කරන්නේ ගඟ ළඟ තියෙන රෝහලක.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "sk": {
+  "m2m": {
+   "score": 0.883,
+   "back_m2m": 0.85,
+   "back_madlad": 0.915,
+   "untranslated": 0,
+   "example": "Môj brat pracuje v nemocnici pri rieke.",
+   "own_back": "My brother works in a hospital on the river."
+  },
+  "madlad": {
+   "score": 0.898,
+   "back_m2m": 0.866,
+   "back_madlad": 0.93,
+   "untranslated": 0,
+   "example": "Môj brat pracuje v nemocnici pri rieke.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "sl": {
+  "m2m": {
+   "score": 0.86,
+   "back_m2m": 0.832,
+   "back_madlad": 0.889,
+   "untranslated": 0,
+   "example": "Moj brat dela v bolnišnici blizu reke.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.89,
+   "back_m2m": 0.869,
+   "back_madlad": 0.911,
+   "untranslated": 0,
+   "example": "Moj brat dela v bolnišnici blizu reke.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "so": {
+  "m2m": {
+   "score": 0.386,
+   "back_m2m": 0.389,
+   "back_madlad": 0.383,
+   "untranslated": 4,
+   "example": "Waayo, waxaan u baahan tahay in la xayawaanka xayawaanka ka mid ah xayawaanka.",
+   "own_back": "“I am the one who gives you the gift of the worshipers."
+  },
+  "madlad": {
+   "score": 0.536,
+   "back_m2m": 0.328,
+   "back_madlad": 0.743,
+   "untranslated": 0,
+   "example": "Walaalkay wuxuu ka shaqeeyaa isbitaal ku yaalla webiga.",
+   "own_back": "My brother works in a hospital on the river."
+  }
+ },
+ "es": {
+  "m2m": {
+   "score": 0.867,
+   "back_m2m": 0.845,
+   "back_madlad": 0.89,
+   "untranslated": 0,
+   "example": "Mi hermano trabaja en un hospital cerca del río.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.903,
+   "back_m2m": 0.884,
+   "back_madlad": 0.922,
+   "untranslated": 0,
+   "example": "Mi hermano trabaja en un hospital cerca del río.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "su": {
+  "m2m": {
+   "score": 0.528,
+   "back_m2m": 0.523,
+   "back_madlad": 0.532,
+   "untranslated": 0,
+   "example": "Anjeunna aya di rumah sakit di sakuliah sungai.",
+   "own_back": "He was in a hospital on the river side."
+  },
+  "madlad": {
+   "score": 0.588,
+   "back_m2m": 0.507,
+   "back_madlad": 0.669,
+   "untranslated": 1,
+   "example": "Bapakku kerja ing rumah sakit cedhak kali.",
+   "own_back": "My father worked in a hospital nearby."
+  }
+ },
+ "sw": {
+  "m2m": {
+   "score": 0.753,
+   "back_m2m": 0.766,
+   "back_madlad": 0.739,
+   "untranslated": 0,
+   "example": "Ndugu yangu anafanya kazi katika hospitali karibu na mto.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.896,
+   "back_m2m": 0.89,
+   "back_madlad": 0.903,
+   "untranslated": 0,
+   "example": "Ndugu yangu anafanya kazi katika hospitali karibu na mto.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "ss": {
+  "m2m": {
+   "score": 0.292,
+   "back_m2m": 0.284,
+   "back_madlad": 0.299,
+   "untranslated": 0,
+   "example": "Ngena ngemvume nge-akhawunti ye-Hospital Near the River",
+   "own_back": "Log in with Hospital Near the River account"
+  },
+  "madlad": {
+   "score": 0.6,
+   "back_m2m": 0.472,
+   "back_madlad": 0.727,
+   "untranslated": 2,
+   "example": "Udade wami usebenza esiteshini sekunakekelwa kwempilo esiseduze nemfula.",
+   "own_back": "My sister works at a health care station near the river."
+  }
+ },
+ "sv": {
+  "m2m": {
+   "score": 0.892,
+   "back_m2m": 0.886,
+   "back_madlad": 0.897,
+   "untranslated": 0,
+   "example": "Min bror arbetar på ett sjukhus nära floden.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.89,
+   "back_m2m": 0.87,
+   "back_madlad": 0.909,
+   "untranslated": 0,
+   "example": "Min bror jobbar på ett sjukhus nära floden.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "tl": {
+  "m2m": {
+   "score": 0.656,
+   "back_m2m": 0.662,
+   "back_madlad": 0.65,
+   "untranslated": 2,
+   "example": "Ang aking kapatid ay nagtrabaho sa isang ospital malapit sa dagat.",
+   "own_back": "My brother worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.796,
+   "back_m2m": 0.692,
+   "back_madlad": 0.9,
+   "untranslated": 0,
+   "example": "Ang aking kapatid na lalaki ay nagtatrabaho sa isang ospital malapit sa ilog.",
+   "own_back": "My brother worked in a hospital near the river."
+  }
+ },
+ "ta": {
+  "m2m": {
+   "score": 0.625,
+   "back_m2m": 0.618,
+   "back_madlad": 0.631,
+   "untranslated": 0,
+   "example": "என் சகோதரர் ஒரு ரயிலில் மருத்துவமனையில் வேலை செய்கிறார்.",
+   "own_back": "My brother is working in a hospital."
+  },
+  "madlad": {
+   "score": 0.76,
+   "back_m2m": 0.707,
+   "back_madlad": 0.813,
+   "untranslated": 0,
+   "example": "என் சகோதரன் ஆற்றின் அருகே ஒரு மருத்துவமனையில் வேலை செய்கிறார்.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "th": {
+  "m2m": {
+   "score": 0.796,
+   "back_m2m": 0.792,
+   "back_madlad": 0.801,
+   "untranslated": 0,
+   "example": "พี่ชายของฉันทํางานในโรงพยาบาลใกล้กับแม่น้ํา",
+   "own_back": "My brother worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.773,
+   "back_m2m": 0.741,
+   "back_madlad": 0.805,
+   "untranslated": 0,
+   "example": "พี่ชายฉันทำงานที่โรงพยาบาล ใกล้แม่น้ำ",
+   "own_back": "My brother works at a hospital near the river."
+  }
+ },
+ "tn": {
+  "m2m": {
+   "score": 0.153,
+   "back_m2m": 0.144,
+   "back_madlad": 0.161,
+   "untranslated": 0,
+   "example": "Tshekki ya go tsenngwa ke tlhokomelwa ke bokgwakgwa ka bokgwakgwa.",
+   "own_back": "In this way, we will be able to establish the right of conduct for the purposes of law enforcement."
+  },
+  "madlad": {
+   "score": 0.344,
+   "back_m2m": 0.201,
+   "back_madlad": 0.487,
+   "untranslated": 1,
+   "example": "Mmopi wa me o dira mo sepetlele se se kwa godimo ga noka.",
+   "own_back": "My father runs the hospital on top of the nook."
+  }
+ },
+ "tr": {
+  "m2m": {
+   "score": 0.789,
+   "back_m2m": 0.793,
+   "back_madlad": 0.785,
+   "untranslated": 0,
+   "example": "Kardeşim nehir kenarında bir hastanede çalışıyor.",
+   "own_back": "My brother works in a hospital on the river side."
+  },
+  "madlad": {
+   "score": 0.808,
+   "back_m2m": 0.806,
+   "back_madlad": 0.809,
+   "untranslated": 0,
+   "example": "Kardeşim nehrin yakınındaki bir hastanede çalışıyor.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "uk": {
+  "m2m": {
+   "score": 0.831,
+   "back_m2m": 0.802,
+   "back_madlad": 0.859,
+   "untranslated": 0,
+   "example": "Мій брат працює в лікарні поблизу річки.",
+   "own_back": "My brother works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.846,
+   "back_m2m": 0.817,
+   "back_madlad": 0.876,
+   "untranslated": 0,
+   "example": "Мій брат працює в лікарні біля річки.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "ur": {
+  "m2m": {
+   "score": 0.787,
+   "back_m2m": 0.78,
+   "back_madlad": 0.793,
+   "untranslated": 0,
+   "example": "میری بہن ایک دریا کے قریب ایک ہسپتال میں کام کرتی ہے.",
+   "own_back": "My sister works in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.793,
+   "back_m2m": 0.76,
+   "back_madlad": 0.827,
+   "untranslated": 0,
+   "example": "میرا بھائی دریا کے قریب ایک ہسپتال میں کام کرتا ہے.",
+   "own_back": "My brother works in a hospital near the sea."
+  }
+ },
+ "uz": {
+  "m2m": {
+   "score": 0.284,
+   "back_m2m": 0.286,
+   "back_madlad": 0.283,
+   "untranslated": 2,
+   "example": "O‘z o‘z o‘zi o‘z o’z o‘z bir hospitalda o‘z o'z o‘z rini.",
+   "own_back": "O’z o’z, o’z or o’z in a hospital."
+  },
+  "madlad": {
+   "score": 0.427,
+   "back_m2m": 0.206,
+   "back_madlad": 0.648,
+   "untranslated": 0,
+   "example": "Акам дарё яқинидаги шифохонада ишлайди.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "vi": {
+  "m2m": {
+   "score": 0.855,
+   "back_m2m": 0.857,
+   "back_madlad": 0.853,
+   "untranslated": 0,
+   "example": "Anh trai tôi làm việc trong một bệnh viện gần sông.",
+   "own_back": "My brother worked in a hospital near the river."
+  },
+  "madlad": {
+   "score": 0.857,
+   "back_m2m": 0.863,
+   "back_madlad": 0.851,
+   "untranslated": 0,
+   "example": "Anh trai tôi làm việc trong một bệnh viện gần sông.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "cy": {
+  "m2m": {
+   "score": 0.426,
+   "back_m2m": 0.433,
+   "back_madlad": 0.42,
+   "untranslated": 0,
+   "example": "Mae'r brother yn gweithio mewn chymheredd lle mae'r rwyf.",
+   "own_back": "The brother is working at the temperature where I am."
+  },
+  "madlad": {
+   "score": 0.789,
+   "back_m2m": 0.672,
+   "back_madlad": 0.906,
+   "untranslated": 0,
+   "example": "Mae fy nhad yn gweithio mewn ysbyty gerllaw'r afon.",
+   "own_back": "My father works in a hospital near the river."
+  }
+ },
+ "fy": {
+  "m2m": {
+   "score": 0.612,
+   "back_m2m": 0.581,
+   "back_madlad": 0.642,
+   "untranslated": 0,
+   "example": "My broer wurket yn in hospitaal by de rivier.",
+   "own_back": "My brother worked in a hospital by the river."
+  },
+  "madlad": {
+   "score": 0.586,
+   "back_m2m": 0.499,
+   "back_madlad": 0.672,
+   "untranslated": 0,
+   "example": "Myn broer wurket yn in sikehûs by de rivier.",
+   "own_back": "My brother works in a hospital by the river."
+  }
+ },
+ "wo": {
+  "m2m": {
+   "score": 0.103,
+   "back_m2m": 0.089,
+   "back_madlad": 0.117,
+   "untranslated": 1,
+   "example": "Wolof.com - Wolof.ca",
+   "own_back": "Wolof.com - Wolof.ca"
+  },
+  "madlad": {
+   "score": 0.221,
+   "back_m2m": 0.201,
+   "back_madlad": 0.241,
+   "untranslated": 2,
+   "example": "Ndeer mi woowa ci suuj bi ci dellu.",
+   "own_back": "Ndeer mi woowa ci suuj bi ci dellu."
+  }
+ },
+ "xh": {
+  "m2m": {
+   "score": 0.554,
+   "back_m2m": 0.53,
+   "back_madlad": 0.578,
+   "untranslated": 2,
+   "example": "I-brother yam usebenza kwi-hospital e-River.",
+   "own_back": "My brother works at the River Hospital."
+  },
+  "madlad": {
+   "score": 0.635,
+   "back_m2m": 0.563,
+   "back_madlad": 0.707,
+   "untranslated": 0,
+   "example": "Udade wam usebenza kwisibhedlele esifutshane nomlambo.",
+   "own_back": "My sister works in a hospital near the river."
+  }
+ },
+ "yi": {
+  "m2m": {
+   "score": 0.511,
+   "back_m2m": 0.458,
+   "back_madlad": 0.565,
+   "untranslated": 1,
+   "example": "עס איז געגרינדעט אין בית חולים ליד הנהר.",
+   "own_back": "There is no hospital near the river."
+  },
+  "madlad": {
+   "score": 0.446,
+   "back_m2m": 0.186,
+   "back_madlad": 0.706,
+   "untranslated": 0,
+   "example": "מײַן ברודער אַרבעט אין אַ הויזגעזינד נאָענט צום ים.",
+   "own_back": "My brother works in a household close to the sea."
+  }
+ },
+ "yo": {
+  "m2m": {
+   "score": 0.383,
+   "back_m2m": 0.386,
+   "back_madlad": 0.379,
+   "untranslated": 1,
+   "example": "Ọlọrun mi ṣiṣẹ ni oju-iwe ọgbin nigba ti awọn orilẹ-ede.",
+   "own_back": "My God works in the hospital while the nations."
+  },
+  "madlad": {
+   "score": 0.442,
+   "back_m2m": 0.335,
+   "back_madlad": 0.549,
+   "untranslated": 0,
+   "example": "Ọmọbinrin mi n ṣiṣẹ ni ile-iwosan ti o wa nibẹ.",
+   "own_back": "My daughter works in the hospital there."
+  }
+ },
+ "zu": {
+  "m2m": {
+   "score": 0.542,
+   "back_m2m": 0.536,
+   "back_madlad": 0.549,
+   "untranslated": 1,
+   "example": "I-brother yami isebenza emzimbeni e-River.",
+   "own_back": "My brother works on the River body."
+  },
+  "madlad": {
+   "score": 0.653,
+   "back_m2m": 0.563,
+   "back_madlad": 0.742,
+   "untranslated": 1,
+   "example": "Udadewethu usebenza esibhedlela esiseduze nomfula.",
+   "own_back": "My brother works in a hospital near the river."
+  }
+ },
+ "te": {
+  "madlad": {
+   "score": 0.835,
+   "back_madlad": 0.835,
+   "untranslated": 0,
+   "example": "నా సోదరుడు నది దగ్గర ఒక ఆసుపత్రిలో పనిచేస్తుంది.",
+   "own_back": "My brother works in a hospital nearby."
+  }
+ }
+}

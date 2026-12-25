@@ -1,0 +1,14 @@
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+sentencepiece==0.2.3
+piper-tts[zh,ja,th]==1.9.2
+numpy==2.4.6
+# GPU libraries (used only with an NVIDIA graphics card)
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.29.0.40
+# Tests
+pytest==9.2.0
+httpx==0.29.0

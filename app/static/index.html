@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dub a video</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;
+ --bg:#f4f6f5;--panel:#fff;--ink:#16211e;--soft:#56635f;--line:#d3dbd8;--accent:#0b6b57;--on:#fff;
+ --warn-bg:#fdf1d8;--warn:#6b4700;--bad-bg:#fde8e4;--bad:#96260f;--track:#e2e9e6}
+@media(prefers-color-scheme:dark){:root{--bg:#111716;--panel:#1a2220;--ink:#e6edea;--soft:#9daca7;
+ --line:#33403c;--accent:#5cc9ad;--on:#06231c;--warn-bg:#382b10;--warn:#f3d391;--bad-bg:#401b14;--bad:#ffb5a5;--track:#2a3532}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.75rem;margin:0;letter-spacing:-.01em}
+h2{font-size:1.1rem;margin:0 0 14px}
+.sub{color:var(--soft);margin:4px 0 26px}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:start}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;margin:18px 0 6px}
+select,button{font:inherit;color:inherit}
+select{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.drop{display:block;margin:0;padding:26px 16px;text-align:center;border:2px dashed var(--line);border-radius:8px;
+ background:var(--panel);cursor:pointer;font-weight:400;overflow-wrap:anywhere}
+.drop b{display:block}.drop small{color:var(--soft)}
+.drop:hover,.drop.over{border-color:var(--accent)}
+.drop:focus-within,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.hint{font-size:.88rem;color:var(--soft);margin:6px 0 0;overflow-wrap:anywhere}
+.note{padding:10px 14px;border-radius:6px;margin:14px 0;overflow-wrap:anywhere;background:var(--warn-bg);color:var(--warn)}
+.note.bad{background:var(--bad-bg);color:var(--bad)}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel);
+ cursor:pointer;text-decoration:none;color:inherit}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:600}
+#go{width:100%;margin-top:22px;padding:13px}
+.btn:disabled{opacity:.55;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+video{width:100%;max-height:60vh;background:#000;border-radius:8px;display:block}
+ol{list-style:none;margin:0;padding:0}
+.stage{padding:9px 0;border-bottom:1px solid var(--line)}
+.stage div{display:flex;justify-content:space-between;gap:12px}
+.stage span:last-child{color:var(--soft);font-size:.9rem;text-align:right;font-variant-numeric:tabular-nums}
+.stage.waiting,.stage.skipped{color:var(--soft)}
+.stage.running span:first-child{font-weight:600}
+.stage.failed span{color:var(--bad)}
+progress{appearance:none;width:100%;height:6px;border:0;border-radius:3px;background:var(--track);margin-top:6px;display:block}
+progress::-webkit-progress-bar{background:var(--track);border-radius:3px}
+progress::-webkit-progress-value{background:var(--accent);border-radius:3px}
+progress::-moz-progress-bar{background:var(--accent);border-radius:3px}
+#history{margin-top:44px}
+#history li{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+#history li>button:first-child{flex:1;min-width:0;text-align:left;background:none;border:0;padding:4px 0;cursor:pointer;overflow-wrap:anywhere}
+#history li>button:first-child:hover{color:var(--accent)}
+#history small{display:block;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<h1>Dub a video</h1>
+<p class="sub">Translate the speech in a video into another language. Everything runs on this computer.</p>
+<div id="setup" class="note bad" role="alert" hidden></div>
+<div class="cols">
+<form id="form">
+  <label class="drop" id="drop"><input type="file" id="file" accept="video/*,.mkv,.avi,.flv,.wmv,.ts">
+    <b id="fname">Choose a video or drop it here</b><small id="fmeta"></small></label>
+  <label for="source">Language spoken in the video</label>
+  <select id="source"></select>
+  <label for="target">Translate into</label>
+  <select id="target"></select>
+  <div id="quality" class="note" hidden></div>
+  <div id="novoice" class="note" hidden></div>
+  <div id="voicebox">
+    <label for="voice">Voice</label>
+    <select id="voice"></select>
+    <p class="hint" id="license"></p>
+  </div>
+  <div id="formerror" class="note bad" role="alert" hidden></div>
+  <button class="btn main" id="go" disabled>Start dubbing</button>
+</form>
+<section id="job" aria-live="polite"><h2>Progress</h2><p class="hint">Choose a video to begin. The first run also downloads the language models (about 9 GB), so it takes longer.</p></section>
+</div>
+<section id="history" hidden><h2>Your videos</h2><ol id="list"></ol></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const LABEL={extract:"Extract sound",transcribe:"Write down the speech",translate:"Translate",synthesize:"Create the voice",align:"Match the timing",merge:"Build the video"};
+const STATE={waiting:"Waiting",done:"Done",skipped:"Not needed",failed:"Failed",queued:"Waiting",running:"Working"};
+let langs={},current=null,timer=null,shown="",busy=false;
+
+function el(tag,props={},...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e}
+async function api(url,opt){
+  let r;try{r=await fetch(url,opt)}catch{throw Error("The app is not responding. Is its window still open?")}
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw Error(typeof d.detail==="string"?d.detail:"Something went wrong ("+r.status+").");
+  return d}
+function showError(m){$("formerror").textContent=m||"";$("formerror").hidden=!m}
+const nameOf=c=>c==="auto"?"Auto-detect":(langs[c]?.name||c);
+
+async function init(){
+  const d=await api("/api/languages");
+  d.languages.forEach(l=>langs[l.code]=l);
+  $("fmeta").textContent=d.formats.map(f=>f.slice(1).toUpperCase()).join(", ");
+  if(d.missing_tools.length){$("setup").hidden=false;$("setup").textContent="Missing program: "+d.missing_tools.join(" and ")+". The README explains how to install it."}
+  $("source").append(new Option("Auto-detect","auto"),...d.languages.filter(l=>l.source).map(l=>new Option(l.name,l.code)));
+  const g=["Dubbing and subtitles","Subtitles only (no voice available)","Unreliable translation, with voice","Unreliable translation, subtitles only"].map(t=>el("optgroup",{label:t}));
+  d.languages.forEach(l=>g[(l.translation==="good"?0:2)+(l.voices.length?0:1)].append(new Option(l.name,l.code)));
+  $("target").append(...g);$("target").value="es";
+  pickTarget();await loadHistory();
+  if(location.hash.length>1)openJob(location.hash.slice(1));
+}
+function pickTarget(){
+  const l=langs[$("target").value],has=l.voices.length>0;
+  $("voicebox").hidden=!has;$("novoice").hidden=has;
+  $("novoice").textContent=`There is no free local voice for ${l.name}. You will get translated subtitles, and the video keeps its original sound.`;
+  $("quality").hidden=l.translation==="good";
+  $("quality").textContent=l.translation==="poor"?`Translation into ${l.name} failed our test: the meaning was mostly lost. Do not rely on it.`:`Translation into ${l.name} was weak in our test. Have a speaker check the result.`;
+  $("voice").replaceChildren(...l.voices.map(v=>{
+    const [reg,n,q]=v.id.split("-");
+    const tag={"open":"","non-commercial":", non-commercial use only","unclear":", check license"}[v.license_class];
+    return new Option(`${n.replaceAll("_"," ")} (${reg.split("_")[1]}, ${q}${tag})`,v.id)}));
+  $("go").textContent=has?"Start dubbing":"Create subtitles";
+  pickVoice()}
+function pickVoice(){
+  const v=langs[$("target").value].voices.find(v=>v.id===$("voice").value);
+  $("license").textContent=v?`Voice license: ${v.license}. Downloads ${v.mb} MB the first time.`:""}
+function pickFile(f){$("fname").textContent=f?f.name:"Choose a video or drop it here";$("go").disabled=!f||busy;showError("")}
+
+$("target").onchange=pickTarget;$("voice").onchange=pickVoice;
+$("file").onchange=()=>pickFile($("file").files[0]);
+for(const t of["dragover","dragleave","drop"])$("drop").addEventListener(t,e=>{
+  e.preventDefault();$("drop").classList.toggle("over",t==="dragover");
+  if(t==="drop"&&e.dataTransfer.files.length){$("file").files=e.dataTransfer.files;pickFile($("file").files[0])}});
+
+$("form").onsubmit=e=>{
+  e.preventDefault();const f=$("file").files[0];if(!f||busy)return;
+  showError("");busy=true;$("go").disabled=true;const label=$("go").textContent;
+  const has=langs[$("target").value].voices.length>0;
+  const q=new URLSearchParams({source:$("source").value,target:$("target").value,voice:has?$("voice").value:""});
+  const x=new XMLHttpRequest();x.open("POST","/api/jobs?"+q);
+  x.setRequestHeader("X-Filename",encodeURIComponent(f.name));
+  x.upload.onprogress=p=>{if(p.lengthComputable)$("go").textContent=`Uploading ${Math.round(100*p.loaded/p.total)}%`};
+  const end=m=>{busy=false;$("go").textContent=label;$("go").disabled=!$("file").files[0];pickTargetLabel();if(m)showError(m)};
+  x.onerror=()=>end("The upload failed. Is the app's window still open?");
+  x.onload=()=>{let d={};try{d=JSON.parse(x.responseText)}catch{}
+    if(x.status===201){end();openJob(d.id);loadHistory()}else end(typeof d.detail==="string"?d.detail:"The upload failed ("+x.status+").")};
+  x.send(f)};
+function pickTargetLabel(){$("go").textContent=langs[$("target").value].voices.length?"Start dubbing":"Create subtitles"}
+
+function openJob(id){current=id;shown="";history.replaceState(null,"","#"+id);clearTimeout(timer);poll()}
+async function poll(){
+  const id=current;if(!id)return;let next=1000;
+  try{const j=await api("/api/jobs/"+id);if(id!==current)return;
+    render(j);if(j.status==="done"||j.status==="failed"){next=0;loadHistory()}}
+  catch(e){if(id!==current)return;
+    if(e.message.includes("no longer")){closeJob();return}
+    shown="";$("job").replaceChildren(el("h2",{textContent:"Progress"}),el("div",{className:"note bad",textContent:e.message}));next=3000}
+  if(next)timer=setTimeout(poll,next)}
+function closeJob(){current=null;shown="";history.replaceState(null,"",location.pathname);
+  $("job").replaceChildren(el("h2",{textContent:"Progress"}),el("p",{className:"hint",textContent:"Choose a video to begin."}))}
+
+function render(j){
+  const key=JSON.stringify(j);if(key===shown)return;shown=key;
+  const box=$("job"),out=[],file=(n,dl)=>`/api/jobs/${j.id}/files/${n}`+(dl?"?download=1":"");
+  const from=j.detected?nameOf(j.detected)+(j.source==="auto"?" (detected)":""):nameOf(j.source);
+  out.push(el("h2",{textContent:j.filename,style:"overflow-wrap:anywhere;margin-bottom:2px"}),
+    el("p",{className:"hint",style:"margin:0 0 14px",textContent:`${from} to ${nameOf(j.target)}${j.voice?"":", subtitles only"}`}));
+  if(j.status==="done"){
+    const v=el("video",{controls:true,src:file("output.mp4")});
+    const t=el("track",{kind:"subtitles",label:nameOf(j.target),srclang:j.target,src:file("translated.vtt"),default:!j.voice});
+    v.append(t);
+    out.push(v,el("div",{className:"row"},
+      el("a",{className:"btn main",href:file("output.mp4",1),textContent:j.voice?"Download dubbed video":"Download video"}),
+      el("a",{className:"btn",href:file("translated.srt",1),textContent:`${nameOf(j.target)} subtitles (SRT)`}),
+      el("a",{className:"btn",href:file("original.srt",1),textContent:"Original subtitles (SRT)"})))}
+  if(j.status==="failed"){
+    const r=el("button",{className:"btn",textContent:"Try again"});
+    r.onclick=async()=>{r.disabled=true;try{await api(`/api/jobs/${j.id}/retry`,{method:"POST"})}catch(e){alert(e.message)}openJob(j.id)};
+    out.push(el("div",{className:"note bad",role:"alert",textContent:j.error||"This job failed."}),el("div",{className:"row",style:"margin-bottom:12px"},r))}
+  j.warnings.forEach(w=>out.push(el("div",{className:"note",textContent:w})));
+  const ol=el("ol");
+  for(const s of j.stages){
+    const live=s.status==="running"||s.status==="retrying";
+    const li=el("li",{className:"stage "+(live?"running":s.status)},el("div",{},el("span",{textContent:LABEL[s.stage]}),
+      el("span",{textContent:s.status==="running"?`${s.message||"Starting"} ${Math.round(s.progress*100)}%`:s.status==="retrying"?s.message:STATE[s.status]})));
+    if(live)li.append(el("progress",{max:1,value:s.progress,ariaLabel:LABEL[s.stage]}));
+    ol.append(li)}
+  out.push(ol);box.replaceChildren(...out)}
+
+async function loadHistory(){
+  let d;try{d=await api("/api/jobs")}catch{return}
+  $("history").hidden=!d.length;
+  $("list").replaceChildren(...d.map(j=>{
+    const o=el("button",{type:"button"},j.filename,el("small",{textContent:`${nameOf(j.detected||j.source)} to ${nameOf(j.target)}, ${{done:"finished",failed:"failed",queued:"waiting",running:"working"}[j.status]}`}));
+    o.onclick=()=>{openJob(j.id);$("job").scrollIntoView({behavior:"smooth",block:"nearest"})};
+    const x=el("button",{type:"button",className:"btn",textContent:"Delete",ariaLabel:"Delete "+j.filename});
+    x.onclick=async()=>{if(!confirm(`Delete "${j.filename}" and its results? This cannot be undone.`))return;
+      try{await api("/api/jobs/"+j.id,{method:"DELETE"})}catch(e){alert(e.message)}
+      if(current===j.id)closeJob();loadHistory()};
+    return el("li",{},o,x)}))}
+init().catch(e=>{$("setup").hidden=false;$("setup").textContent=e.message});
+</script>
+</body>
+</html>
